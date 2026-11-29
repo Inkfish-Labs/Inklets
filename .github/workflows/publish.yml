@@ -27,6 +27,24 @@ jobs:
         with:
           node-version: 22
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check out pinned OctoPy source
+        uses: actions/checkout@v4
+        with:
+          repository: inkfish-labs/octopy
+          ref: 2ba1cdbfb4d37f6107db122e274fb97d5c5a7940
+          path: octopy-source
+
+      - name: Install pinned OctoPy
+        run: python -m pip install ./octopy-source
+
+      - name: Verify bundled catalog
+        run: python src/catalog.py --check
+
       - name: Run tests
         run: npm test
 

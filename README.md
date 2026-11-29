@@ -1,8 +1,8 @@
 # LabPlotLib Sidebar
 
-A VS Code activity-bar sidebar for browsing a prebuilt catalog of LabPlotLib
-symbols and plotting functions. Both lists are searchable, and clicking an
-item inserts it into the last active, visible Python editor.
+A VS Code activity-bar sidebar for a plotting-first LabPlotLib catalogue. Each
+card shows a small SVG plot preview, the function name, required and optional
+parameters, and actions for insertion and copying the import.
 
 ## Getting started
 
@@ -11,41 +11,35 @@ item inserts it into the last active, visible Python editor.
    Development Host.
 2. Open a Python file, then select the LabPlotLib icon in the activity bar.
 
-Browsing and inserting snippets do not require Python, the Python extension, or
-LabPlotLib to be installed. To run the inserted code, install `labplotlib` in
-your Python environment: `python -m pip install labplotlib`.
+The sidebar loads the packaged catalogue immediately. Browsing and inserting
+do not require Python, the Python extension, or LabPlotLib to be installed. To
+inspect the API currently installed in the selected Python environment, run
+**LabPlotLib: Refresh Catalogue from Current Python Installation** from the
+Command Palette (`Ctrl+Shift+P`) or select the refresh button. The extension
+does not probe Python automatically.
 
-The bundled catalog is a snapshot of 0.13.0. It includes the Greek and
-planetary symbols and names in the supplied symbol reference, and may differ
-from the version you have installed. The extension does not inspect your
-environment or update the catalog automatically.
+The bundled catalog is generated from LabPlotLib 0.16.0 at commit
+`2ba1cdbfb4d37f6107db122e274fb97d5c5a7940`. Run
+**LabPlotLib: Use Packaged Catalogue** to discard an installed-environment
+refresh for the current extension session.
 
 ## Inserting snippets
 
-- **Symbols:** click, for example, sigma to insert `{symbols['sigma']}`. This
-  is intended for use inside a Python f-string; import the mapping with
-  `from labplotlib import symbols`. Outside an f-string, use
-  `symbols['sigma']` instead (without the outer braces).
-- **Plotting functions:** click a function to insert a call with editable
-  placeholders for its required arguments. Press Tab to move between them.
-  Import the function yourself, for example `from labplotlib import line_plot`.
-  Optional arguments can be added manually. Hover over a function to see its
-  bundled signature and description.
+- **Plotting first:** the Plotting collection opens by default. Switch
+  collections to inspect fitting, measurement, electronics, dimensions,
+  methods, styling, SI units, and constants.
+- **Compact parameters:** required parameter chips are always included in an
+  inserted call. Check an optional parameter chip to include it.
+- **Plot previews:** line, scatter, fit, bands, error-bar, Bode, and generic API
+  cards have lightweight SVG previews that work offline.
+- **Import controls:** copy an import without changing the editor, or enable
+  **Add import before insertion** to include it with a call.
+- Check **Add import statement** to insert the matching import immediately
+  before the snippet at the cursor. An identical import line already in the
+  document is not inserted again.
 
-For example:
-
-```python
-from labplotlib import symbols
-
-label = f"Uncertainty {symbols['sigma']}"
-```
-
-Use double quotes for the outer f-string to keep this syntax compatible with
-Python versions before 3.12.
-
-The plotting list contains public functions defined by `labplotlib.plotting`,
-including `annotate_fit`; it does not include unrelated functions imported by
-that module.
+Run the inserted code in an environment with `labplotlib` installed:
+`python -m pip install labplotlib`.
 
 ## Development
 
@@ -53,7 +47,14 @@ Run the JavaScript tests with `npm test`. To package the extension for local
 installation, use `npx @vscode/vsce package` and install the resulting VSIX via
 VS Code's **Extensions: Install from VSIX** command.
 
-To update the bundled snapshot, edit `src/default-catalog.json` or run
-`src/catalog.py` with the target LabPlotLib version installed and save the JSON
-after the `LABPLOTLIB_CATALOG=` prefix as `src/default-catalog.json`. Update the
-catalog expectations in the tests, then repackage and reinstall the extension.
+The catalog is pinned to the LabPlotLib version and source commit shown above.
+With that LabPlotLib version installed in the selected Python environment,
+regenerate and verify it with:
+
+```powershell
+python src/catalog.py --output src/default-catalog.json
+python src/catalog.py --check
+```
+
+When updating the catalog, change both pins in `src/catalog.py`, update the
+version and source commit here and in `LICENSE.md`, then run `npm test`.

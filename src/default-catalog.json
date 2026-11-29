@@ -1,789 +1,2927 @@
 {
-  "version": "0.12.0",
+  "version": "0.16.0",
+  "sourceCommit": "2ba1cdbfb4d37f6107db122e274fb97d5c5a7940",
   "symbols": [
     {
       "name": "set_empty",
-      "value": "\u2205"
+      "value": "\u2205",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_union",
-      "value": "\u222a"
+      "value": "\u222a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_intersection",
-      "value": "\u2229"
+      "value": "\u2229",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_element_of",
-      "value": "\u2208"
+      "value": "\u2208",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_not_element_of",
-      "value": "\u2209"
+      "value": "\u2209",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_subset_of",
-      "value": "\u2286"
+      "value": "\u2286",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_proper_subset_of",
-      "value": "\u2282"
+      "value": "\u2282",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_not_subset_of",
-      "value": "\u2284"
+      "value": "\u2284",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_superset_of",
-      "value": "\u2287"
+      "value": "\u2287",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_proper_superset_of",
-      "value": "\u2283"
+      "value": "\u2283",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_is_not_superset_of",
-      "value": "\u2285"
+      "value": "\u2285",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_universal",
-      "value": "\ud835\udd4c"
+      "value": "\ud835\udd4c",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_minus",
-      "value": "\u2216"
+      "value": "\u2216",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_cartesian_product",
-      "value": "\u00d7"
+      "value": "\u00d7",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_difference",
-      "value": "\\"
+      "value": "\\",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "delta",
-      "value": "\u0394"
+      "value": "\u0394",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_cardinality",
-      "value": "|"
+      "value": "|",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_complement",
-      "value": "'"
+      "value": "'",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_power_set",
-      "value": "\u2119"
+      "value": "\u2119",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_contains_as_member",
-      "value": "\u220b"
+      "value": "\u220b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "set_does_not_contain_as_member",
-      "value": "\u220c"
+      "value": "\u220c",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "complex_numbers",
-      "value": "\u2102"
+      "value": "\u2102",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "real_numbers",
-      "value": "\u211d"
+      "value": "\u211d",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "rational_numbers",
-      "value": "\u211a"
+      "value": "\u211a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "integers",
-      "value": "\u2124"
+      "value": "\u2124",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "natural_numbers",
-      "value": "\u2115"
+      "value": "\u2115",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_i",
-      "value": "\u2071"
+      "value": "\u2071",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_n",
-      "value": "\u207f"
+      "value": "\u207f",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_plus_sign",
-      "value": "\u207a"
+      "value": "\u207a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_minus",
-      "value": "\u207b"
+      "value": "\u207b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_zero_0",
-      "value": "\u2070"
+      "value": "\u2070",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_one_1",
-      "value": "\u00b9"
+      "value": "\u00b9",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "squared",
-      "value": "\u00b2"
+      "value": "\u00b2",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "cubed",
-      "value": "\u00b3"
+      "value": "\u00b3",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_four_4",
-      "value": "\u2074"
+      "value": "\u2074",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_five_5",
-      "value": "\u2075"
+      "value": "\u2075",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_six_6",
-      "value": "\u2076"
+      "value": "\u2076",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_seven_7",
-      "value": "\u2077"
+      "value": "\u2077",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_eight_8",
-      "value": "\u2078"
+      "value": "\u2078",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "superscript_nine_9",
-      "value": "\u2079"
+      "value": "\u2079",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_zero_0",
-      "value": "\u2080"
+      "value": "\u2080",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_one_1",
-      "value": "\u2081"
+      "value": "\u2081",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_two_2",
-      "value": "\u2082"
+      "value": "\u2082",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_three_3",
-      "value": "\u2083"
+      "value": "\u2083",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_four_4",
-      "value": "\u2084"
+      "value": "\u2084",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_five_5",
-      "value": "\u2085"
+      "value": "\u2085",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_six_6",
-      "value": "\u2086"
+      "value": "\u2086",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_seven_7",
-      "value": "\u2087"
+      "value": "\u2087",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_eight_8",
-      "value": "\u2088"
+      "value": "\u2088",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "subscript_nine_9",
-      "value": "\u2089"
+      "value": "\u2089",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_half_1_2",
-      "value": "\u00bd"
+      "value": "\u00bd",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_zero_thirds_0_3",
-      "value": "\u2189"
+      "value": "\u2189",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_third_1_3",
-      "value": "\u2153"
+      "value": "\u2153",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_two_thirds_2_3",
-      "value": "\u2154"
+      "value": "\u2154",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_quarter_1_4",
-      "value": "\u00bc"
+      "value": "\u00bc",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_three_quarters_3_4",
-      "value": "\u00be"
+      "value": "\u00be",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_fifth_1_5",
-      "value": "\u2155"
+      "value": "\u2155",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_two_fifths_2_5",
-      "value": "\u2156"
+      "value": "\u2156",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_three_fifths_3_5",
-      "value": "\u2157"
+      "value": "\u2157",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_four_fifths_4_5",
-      "value": "\u2158"
+      "value": "\u2158",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_sixth_1_6",
-      "value": "\u2159"
+      "value": "\u2159",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_five_sixths_5_6",
-      "value": "\u215a"
+      "value": "\u215a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_seventh_1_7",
-      "value": "\u2150"
+      "value": "\u2150",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_eighth_1_8",
-      "value": "\u215b"
+      "value": "\u215b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_three_eighths_3_8",
-      "value": "\u215c"
+      "value": "\u215c",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_five_eighths_5_8",
-      "value": "\u215d"
+      "value": "\u215d",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_seven_eighths_7_8",
-      "value": "\u215e"
+      "value": "\u215e",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_ninth_1_9",
-      "value": "\u2151"
+      "value": "\u2151",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fraction_one_tenth_1_10",
-      "value": "\u2152"
+      "value": "\u2152",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "degree",
-      "value": "\u00b0"
+      "value": "\u00b0",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "degree_celsius",
-      "value": "\u00b0C"
+      "value": "\u00b0C",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "degree_fahrenheit",
-      "value": "\u00b0F"
+      "value": "\u00b0F",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "diameter",
-      "value": "\u2300"
+      "value": "\u2300",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "multiplication",
-      "value": "\u00d7"
+      "value": "\u00d7",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "division",
-      "value": "\u00f7"
+      "value": "\u00f7",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "left_floor",
-      "value": "\u230a"
+      "value": "\u230a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "right_floor",
-      "value": "\u230b"
+      "value": "\u230b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "left_ceiling",
-      "value": "\u2308"
+      "value": "\u2308",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "right_ceiling",
-      "value": "\u2309"
+      "value": "\u2309",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "product",
-      "value": "\u220f"
+      "value": "\u220f",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "coproduct",
-      "value": "\u2210"
+      "value": "\u2210",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "summation",
-      "value": "\u2211"
+      "value": "\u2211",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "summation_top",
-      "value": "\u23b2"
+      "value": "\u23b2",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "summation_bottom",
-      "value": "\u23b3"
+      "value": "\u23b3",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "partial_differential",
-      "value": "\u2202"
+      "value": "\u2202",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "integral",
-      "value": "\u222b"
+      "value": "\u222b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "top_half_integral",
-      "value": "\u2320"
+      "value": "\u2320",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "bottom_half_integral",
-      "value": "\u2321"
+      "value": "\u2321",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "not_sign",
-      "value": "\u00ac"
+      "value": "\u00ac",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "plus_minus",
-      "value": "\u00b1"
+      "value": "\u00b1",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "pm",
-      "value": "\u00b1"
+      "value": "\u00b1",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "square_root",
-      "value": "\u221a"
+      "value": "\u221a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "cube_root",
-      "value": "\u221b"
+      "value": "\u221b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "fourth_root",
-      "value": "\u221c"
+      "value": "\u221c",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "proportional_to",
-      "value": "\u221d"
+      "value": "\u221d",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "infinity",
-      "value": "\u221e"
+      "value": "\u221e",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "right_angle",
-      "value": "\u221f"
+      "value": "\u221f",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "angle",
-      "value": "\u2220"
+      "value": "\u2220",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "therefore",
-      "value": "\u2234"
+      "value": "\u2234",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "approximately_equal_to",
-      "value": "\u2248"
+      "value": "\u2248",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "congruent_to",
-      "value": "\u2245"
+      "value": "\u2245",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "not_equal_to",
-      "value": "\u2260"
+      "value": "\u2260",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "less_than_or_equal_to",
-      "value": "\u2264"
+      "value": "\u2264",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greater_than_or_equal_to",
-      "value": "\u2265"
+      "value": "\u2265",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "right_angle_with_arc",
-      "value": "\u22be"
+      "value": "\u22be",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "right_triangle",
-      "value": "\u22bf"
+      "value": "\u22bf",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "dot_operator",
-      "value": "\u22c5"
+      "value": "\u22c5",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "sigma",
-      "value": "\u03c3"
+      "value": "\u03c3",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_alpha",
-      "value": "\u03b1"
+      "value": "\u03b1",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_beta",
-      "value": "\u03b2"
+      "value": "\u03b2",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_gamma",
-      "value": "\u03b3"
+      "value": "\u03b3",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_delta",
-      "value": "\u03b4"
+      "value": "\u03b4",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_epsilon",
-      "value": "\u03b5"
+      "value": "\u03b5",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_zeta",
-      "value": "\u03b6"
+      "value": "\u03b6",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_eta",
-      "value": "\u03b7"
+      "value": "\u03b7",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_theta",
-      "value": "\u03b8"
+      "value": "\u03b8",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_iota",
-      "value": "\u03b9"
+      "value": "\u03b9",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_kappa",
-      "value": "\u03ba"
+      "value": "\u03ba",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_lambda",
-      "value": "\u03bb"
+      "value": "\u03bb",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_mu",
-      "value": "\u03bc"
+      "value": "\u03bc",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_nu",
-      "value": "\u03bd"
+      "value": "\u03bd",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_xi",
-      "value": "\u03be"
+      "value": "\u03be",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_omicron",
-      "value": "\u03bf"
+      "value": "\u03bf",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_pi",
-      "value": "\u03c0"
+      "value": "\u03c0",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_rho",
-      "value": "\u03c1"
+      "value": "\u03c1",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_sigma",
-      "value": "\u03c3"
+      "value": "\u03c3",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_tau",
-      "value": "\u03c4"
+      "value": "\u03c4",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_upsilon",
-      "value": "\u03c5"
+      "value": "\u03c5",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_phi",
-      "value": "\u03c6"
+      "value": "\u03c6",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_chi",
-      "value": "\u03c7"
+      "value": "\u03c7",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_psi",
-      "value": "\u03c8"
+      "value": "\u03c8",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_omega",
-      "value": "\u03c9"
+      "value": "\u03c9",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_alpha",
-      "value": "\u0391"
+      "value": "\u0391",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_beta",
-      "value": "\u0392"
+      "value": "\u0392",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_gamma",
-      "value": "\u0393"
+      "value": "\u0393",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_delta",
-      "value": "\u0394"
+      "value": "\u0394",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_epsilon",
-      "value": "\u0395"
+      "value": "\u0395",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_zeta",
-      "value": "\u0396"
+      "value": "\u0396",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_eta",
-      "value": "\u0397"
+      "value": "\u0397",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_theta",
-      "value": "\u0398"
+      "value": "\u0398",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_iota",
-      "value": "\u0399"
+      "value": "\u0399",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_kappa",
-      "value": "\u039a"
+      "value": "\u039a",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_lambda",
-      "value": "\u039b"
+      "value": "\u039b",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_mu",
-      "value": "\u039c"
+      "value": "\u039c",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_nu",
-      "value": "\u039d"
+      "value": "\u039d",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_xi",
-      "value": "\u039e"
+      "value": "\u039e",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_omicron",
-      "value": "\u039f"
+      "value": "\u039f",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_pi",
-      "value": "\u03a0"
+      "value": "\u03a0",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_rho",
-      "value": "\u03a1"
+      "value": "\u03a1",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_sigma",
-      "value": "\u03a3"
+      "value": "\u03a3",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_tau",
-      "value": "\u03a4"
+      "value": "\u03a4",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_upsilon",
-      "value": "\u03a5"
+      "value": "\u03a5",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_phi",
-      "value": "\u03a6"
+      "value": "\u03a6",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_chi",
-      "value": "\u03a7"
+      "value": "\u03a7",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_psi",
-      "value": "\u03a8"
+      "value": "\u03a8",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_capital_omega",
-      "value": "\u03a9"
+      "value": "\u03a9",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "greek_final_sigma",
-      "value": "\u03c2"
+      "value": "\u03c2",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_sun",
-      "value": "\u2609"
+      "value": "\u2609",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_mercury",
-      "value": "\u263f"
+      "value": "\u263f",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_venus",
-      "value": "\u2640"
+      "value": "\u2640",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_earth",
-      "value": "\u2641"
+      "value": "\u2641",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_mars",
-      "value": "\u2642"
+      "value": "\u2642",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_jupiter",
-      "value": "\u2643"
+      "value": "\u2643",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_saturn",
-      "value": "\u2644"
+      "value": "\u2644",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_uranus",
-      "value": "\u2645"
+      "value": "\u2645",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_neptune",
-      "value": "\u2646"
+      "value": "\u2646",
+      "importStatement": "from labplotlib import symbols"
     },
     {
       "name": "planet_pluto",
-      "value": "\u2647"
+      "value": "\u2647",
+      "importStatement": "from labplotlib import symbols"
     }
   ],
-  "functions": [
+  "categories": [
     {
-      "name": "annotate_fit",
-      "signature": "(ax: matplotlib.axes._axes.Axes, fit: Any, color: Optional[str] = None) -> None",
-      "description": "Add a text box with the fit parameters (model fits) and \u03c7\u00b2, reduced \u03c7\u00b2, p and R\u00b2.",
-      "required": [
+      "id": "plotting",
+      "label": "Plotting",
+      "entries": [
         {
-          "name": "ax",
-          "keywordOnly": false
+          "name": "annotate_fit",
+          "kind": "callable",
+          "signature": "(ax: matplotlib.axes._axes.Axes, fit: Any, color: str | None = None) -> None",
+          "description": "Add a text box with the fit parameters (model fits) and \u03c7\u00b2, reduced \u03c7\u00b2, p and R\u00b2.",
+          "required": [
+            {
+              "name": "ax",
+              "keywordOnly": false
+            },
+            {
+              "name": "fit",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "color",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import annotate_fit"
         },
         {
-          "name": "fit",
-          "keywordOnly": false
+          "name": "bode_plot",
+          "kind": "callable",
+          "signature": "(frequency: Sequence[float], gain: Sequence[float] | None = None, phase: Sequence[float] | None = None, title: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, gain_db: Sequence[float] | None = None, ax: matplotlib.axes._axes.Axes | None = None, xlabel: str = 'Frequency (Hz)', gain_label: str = 'Gain (dB)', phase_label: str = 'Phase (\u00b0)', label: str | None = None, color: str | None = None, phase_color: str | None = None, marker: str = 'o', linestyle: str = '-', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = 'log') -> matplotlib.figure.Figure",
+          "description": "Bode plot: gain in dB against frequency, with phase in degrees on a twin axis.",
+          "required": [
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "gain",
+              "keywordOnly": false
+            },
+            {
+              "name": "phase",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "gain_db",
+              "keywordOnly": true
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": true
+            },
+            {
+              "name": "gain_label",
+              "keywordOnly": true
+            },
+            {
+              "name": "phase_label",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "phase_color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "linestyle",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import bode_plot"
+        },
+        {
+          "name": "errorbar_plot",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str = 'o', capsize: float = 3, xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "description": "Plot measurements with optional symmetric or asymmetric uncertainties.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "yerr",
+              "keywordOnly": false
+            },
+            {
+              "name": "xerr",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "capsize",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            },
+            {
+              "name": "yscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import errorbar_plot"
+        },
+        {
+          "name": "line_plot",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str | None = None, linestyle: str = '-', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "description": "Draw a line on ax (or a new figure), and return the figure.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "linestyle",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            },
+            {
+              "name": "yscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import line_plot"
+        },
+        {
+          "name": "scatter_plot",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], c: Sequence[float] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str = 'o', cmap: str | matplotlib.colors.Colormap | None = None, colorbar: bool = False, colorbar_label: str | None = None, vmin: float | None = None, vmax: float | None = None, xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "description": "Scatter points, optionally coloured by ``c`` with a colormap and colourbar.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "c",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "cmap",
+              "keywordOnly": true
+            },
+            {
+              "name": "colorbar",
+              "keywordOnly": true
+            },
+            {
+              "name": "colorbar_label",
+              "keywordOnly": true
+            },
+            {
+              "name": "vmin",
+              "keywordOnly": true
+            },
+            {
+              "name": "vmax",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            },
+            {
+              "name": "yscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import scatter_plot"
+        },
+        {
+          "name": "scatter_with_bands",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, confidence_band: bool = True, prediction_band: bool = True, confidence_level: float = 0.95, confidence_uncertainty: float | Sequence[float] | None = None, prediction_uncertainty: float | Sequence[float] | None = None, fit_range: Tuple[float, float] | None = None, show_stats: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "description": "Plot a linear fit with pointwise confidence and prediction bands.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "xerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "use_errors",
+              "keywordOnly": true
+            },
+            {
+              "name": "confidence_band",
+              "keywordOnly": true
+            },
+            {
+              "name": "prediction_band",
+              "keywordOnly": true
+            },
+            {
+              "name": "confidence_level",
+              "keywordOnly": true
+            },
+            {
+              "name": "confidence_uncertainty",
+              "keywordOnly": true
+            },
+            {
+              "name": "prediction_uncertainty",
+              "keywordOnly": true
+            },
+            {
+              "name": "fit_range",
+              "keywordOnly": true
+            },
+            {
+              "name": "show_stats",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "fit_color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            },
+            {
+              "name": "yscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import scatter_with_bands"
+        },
+        {
+          "name": "scatter_with_fit",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, label_intercept: bool = True, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "description": "Plot measurements and a fit (polynomial, or ``model`` when given).",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degree",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "label_slope",
+              "keywordOnly": false
+            },
+            {
+              "name": "label_intercept",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "xerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "use_errors",
+              "keywordOnly": true
+            },
+            {
+              "name": "model",
+              "keywordOnly": true
+            },
+            {
+              "name": "p0",
+              "keywordOnly": true
+            },
+            {
+              "name": "show_stats",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "fit_color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            },
+            {
+              "name": "yscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import scatter_with_fit"
+        },
+        {
+          "name": "scatter_with_residuals",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, figsize: Tuple[float, float] = (8, 7), *, axes: Tuple[matplotlib.axes._axes.Axes, matplotlib.axes._axes.Axes] | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "description": "Plot a fit (polynomial, or ``model``) and its residuals (observed minus predicted).",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degree",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "label_slope",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "axes",
+              "keywordOnly": true
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "xerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "use_errors",
+              "keywordOnly": true
+            },
+            {
+              "name": "model",
+              "keywordOnly": true
+            },
+            {
+              "name": "p0",
+              "keywordOnly": true
+            },
+            {
+              "name": "show_stats",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "fit_color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "xscale",
+              "keywordOnly": true
+            },
+            {
+              "name": "yscale",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import scatter_with_residuals"
         }
       ]
     },
     {
-      "name": "bode_plot",
-      "signature": "(frequency: Sequence[float], gain: Optional[Sequence[float]] = None, phase: Optional[Sequence[float]] = None, title: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, gain_db: Optional[Sequence[float]] = None, ax: Optional[matplotlib.axes._axes.Axes] = None, xlabel: str = 'Frequency (Hz)', gain_label: str = 'Gain (dB)', phase_label: str = 'Phase (\u00b0)', label: Optional[str] = None, color: Optional[str] = None, phase_color: Optional[str] = None, marker: str = 'o', linestyle: str = '-', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = 'log') -> matplotlib.figure.Figure",
-      "description": "Bode plot: gain in dB against frequency, with phase in degrees on a twin axis.",
-      "required": [
+      "id": "fitting",
+      "label": "Fitting",
+      "entries": [
         {
-          "name": "frequency",
-          "keywordOnly": false
+          "name": "ModelFit",
+          "kind": "callable",
+          "signature": "(model: Callable[..., Any], names: Tuple[str, ...], values: numpy.ndarray, uncertainties: numpy.ndarray, covariance: numpy.ndarray, residuals: numpy.ndarray, dof: int, r_squared: float | None, chi_squared: float | None = None, reduced_chi_squared: float | None = None, p_value: float | None = None) -> None",
+          "description": "Result of :func:`fit_model`.",
+          "required": [
+            {
+              "name": "model",
+              "keywordOnly": false
+            },
+            {
+              "name": "names",
+              "keywordOnly": false
+            },
+            {
+              "name": "values",
+              "keywordOnly": false
+            },
+            {
+              "name": "uncertainties",
+              "keywordOnly": false
+            },
+            {
+              "name": "covariance",
+              "keywordOnly": false
+            },
+            {
+              "name": "residuals",
+              "keywordOnly": false
+            },
+            {
+              "name": "dof",
+              "keywordOnly": false
+            },
+            {
+              "name": "r_squared",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "chi_squared",
+              "keywordOnly": false
+            },
+            {
+              "name": "reduced_chi_squared",
+              "keywordOnly": false
+            },
+            {
+              "name": "p_value",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import ModelFit"
+        },
+        {
+          "name": "diode",
+          "kind": "callable",
+          "signature": "(voltage, i_s, n_vt)",
+          "description": "Shockley diode: i_s * (exp(voltage / n_vt) - 1); n_vt is ideality factor times kT/q.",
+          "required": [
+            {
+              "name": "voltage",
+              "keywordOnly": false
+            },
+            {
+              "name": "i_s",
+              "keywordOnly": false
+            },
+            {
+              "name": "n_vt",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import diode"
+        },
+        {
+          "name": "exponential_decay",
+          "kind": "callable",
+          "signature": "(t, amplitude, tau, offset)",
+          "description": "offset + amplitude * exp(-t / tau): RC discharge.",
+          "required": [
+            {
+              "name": "t",
+              "keywordOnly": false
+            },
+            {
+              "name": "amplitude",
+              "keywordOnly": false
+            },
+            {
+              "name": "tau",
+              "keywordOnly": false
+            },
+            {
+              "name": "offset",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import exponential_decay"
+        },
+        {
+          "name": "exponential_rise",
+          "kind": "callable",
+          "signature": "(t, amplitude, tau, offset)",
+          "description": "offset + amplitude * (1 - exp(-t / tau)): RC charging.",
+          "required": [
+            {
+              "name": "t",
+              "keywordOnly": false
+            },
+            {
+              "name": "amplitude",
+              "keywordOnly": false
+            },
+            {
+              "name": "tau",
+              "keywordOnly": false
+            },
+            {
+              "name": "offset",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import exponential_rise"
+        },
+        {
+          "name": "fit_model",
+          "kind": "callable",
+          "signature": "(model: Callable[..., Any], x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000) -> labplotlib.fitting.ModelFit",
+          "description": "Fit ``model(x, *parameters)`` to y by (weighted) least squares.",
+          "required": [
+            {
+              "name": "model",
+              "keywordOnly": false
+            },
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "yerr",
+              "keywordOnly": false
+            },
+            {
+              "name": "p0",
+              "keywordOnly": false
+            },
+            {
+              "name": "bounds",
+              "keywordOnly": true
+            },
+            {
+              "name": "maxfev",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import fit_model"
+        },
+        {
+          "name": "fit_statistics",
+          "kind": "callable",
+          "signature": "(fit: Any) -> list",
+          "description": "Lines of text for chi-squared, reduced chi-squared, p-value and R\u00b2 of a fit.",
+          "required": [
+            {
+              "name": "fit",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.fitting import fit_statistics"
+        },
+        {
+          "name": "gaussian",
+          "kind": "callable",
+          "signature": "(x, amplitude, mean, sigma, offset)",
+          "description": "Gaussian peak with standard deviation ``sigma`` on a constant offset.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "amplitude",
+              "keywordOnly": false
+            },
+            {
+              "name": "mean",
+              "keywordOnly": false
+            },
+            {
+              "name": "sigma",
+              "keywordOnly": false
+            },
+            {
+              "name": "offset",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import gaussian"
+        },
+        {
+          "name": "lorentzian",
+          "kind": "callable",
+          "signature": "(x, amplitude, center, width, offset)",
+          "description": "Lorentzian peak; ``width`` is the full width at half maximum, so Q = center / width.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "amplitude",
+              "keywordOnly": false
+            },
+            {
+              "name": "center",
+              "keywordOnly": false
+            },
+            {
+              "name": "width",
+              "keywordOnly": false
+            },
+            {
+              "name": "offset",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import lorentzian"
+        },
+        {
+          "name": "power_law",
+          "kind": "callable",
+          "signature": "(x, coefficient, exponent)",
+          "description": "coefficient * x ** exponent.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "coefficient",
+              "keywordOnly": false
+            },
+            {
+              "name": "exponent",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import power_law"
         }
       ]
     },
     {
-      "name": "errorbar_plot",
-      "signature": "(x: Sequence[float], y: Sequence[float], yerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, marker: str = 'o', capsize: float = 3, xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
-      "description": "Plot measurements with optional symmetric or asymmetric uncertainties.",
-      "required": [
+      "id": "measurement",
+      "label": "Measurements",
+      "entries": [
         {
-          "name": "x",
-          "keywordOnly": false
+          "name": "Measurement",
+          "kind": "callable",
+          "signature": "(value: Any, uncertainty: Any | None = None, unit: str | labplotlib.dimensions.Unit | None = None, prefix: str | None = None) -> None",
+          "description": "Scalar or array of values and their absolute standard uncertainties.",
+          "required": [
+            {
+              "name": "value",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "uncertainty",
+              "keywordOnly": false
+            },
+            {
+              "name": "unit",
+              "keywordOnly": false
+            },
+            {
+              "name": "prefix",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import Measurement"
         },
         {
-          "name": "y",
-          "keywordOnly": false
+          "name": "arccos",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Inverse cosine, in radians; requires |value| < 1. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import arccos"
+        },
+        {
+          "name": "arcsin",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Inverse sine, in radians; requires |value| < 1. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import arcsin"
+        },
+        {
+          "name": "arctan",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Inverse tangent, in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import arctan"
+        },
+        {
+          "name": "cos",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Cosine of an angle in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import cos"
+        },
+        {
+          "name": "exp",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Exponential, e**value. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import exp"
+        },
+        {
+          "name": "log",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Natural logarithm; requires a positive value. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import log"
+        },
+        {
+          "name": "log10",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Base-10 logarithm; requires a positive value. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import log10"
+        },
+        {
+          "name": "sin",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Sine of an angle in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import sin"
+        },
+        {
+          "name": "sqrt",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Square root; requires a positive value (zero is allowed without uncertainty). Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import sqrt"
+        },
+        {
+          "name": "tan",
+          "kind": "callable",
+          "signature": "(x: Any) -> labplotlib.measurement.Measurement",
+          "description": "Tangent of an angle in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import tan"
+        },
+        {
+          "name": "unpack_measurements",
+          "kind": "callable",
+          "signature": "(data: Any) -> tuple",
+          "description": "Return numerical data and errors, including a Series of scalar Measurements.",
+          "required": [
+            {
+              "name": "data",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.measurement import unpack_measurements"
         }
       ]
     },
     {
-      "name": "line_plot",
-      "signature": "(x: Sequence[float], y: Sequence[float], title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, marker: Optional[str] = None, linestyle: str = '-', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
-      "description": "Draw a line on ax (or a new figure), and return the figure.",
-      "required": [
+      "id": "electronics",
+      "label": "Electronics",
+      "entries": [
         {
-          "name": "x",
-          "keywordOnly": false
+          "name": "Resonance",
+          "kind": "callable",
+          "signature": "(frequency: float, peak: float, bandwidth: float | None, q_factor: float | None, lower: float | None, upper: float | None) -> None",
+          "description": "Peak location and half-power bandwidth; bandwidth and Q are None if not bracketed.",
+          "required": [
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            },
+            {
+              "name": "peak",
+              "keywordOnly": false
+            },
+            {
+              "name": "bandwidth",
+              "keywordOnly": false
+            },
+            {
+              "name": "q_factor",
+              "keywordOnly": false
+            },
+            {
+              "name": "lower",
+              "keywordOnly": false
+            },
+            {
+              "name": "upper",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import Resonance"
         },
         {
-          "name": "y",
-          "keywordOnly": false
+          "name": "cutoff_frequencies",
+          "kind": "callable",
+          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], *, reference_db: float | None = None, drop_db: float = np.float64(3.010299956639812)) -> numpy.ndarray",
+          "description": "Every frequency where the gain crosses ``reference_db - drop_db`` (the -3 dB points).",
+          "required": [
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            },
+            {
+              "name": "gain_db",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "reference_db",
+              "keywordOnly": true
+            },
+            {
+              "name": "drop_db",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import cutoff_frequencies"
+        },
+        {
+          "name": "cutoff_frequency",
+          "kind": "callable",
+          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], *, reference_db: float | None = None, drop_db: float = np.float64(3.010299956639812), which: Literal['first', 'last'] = 'first') -> float",
+          "description": "The -3 dB frequency; ``which`` picks the first or last crossing when there are several.",
+          "required": [
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            },
+            {
+              "name": "gain_db",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "reference_db",
+              "keywordOnly": true
+            },
+            {
+              "name": "drop_db",
+              "keywordOnly": true
+            },
+            {
+              "name": "which",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import cutoff_frequency"
+        },
+        {
+          "name": "gain_to_db",
+          "kind": "callable",
+          "signature": "(gain: Any) -> labplotlib.measurement.Measurement",
+          "description": "Convert a linear amplitude ratio (e.g. Vout / Vin) to dB, propagating uncertainty.",
+          "required": [
+            {
+              "name": "gain",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import gain_to_db"
+        },
+        {
+          "name": "phase_difference",
+          "kind": "callable",
+          "signature": "(time: Sequence[float], a: Sequence[float], b: Sequence[float], frequency: float) -> float",
+          "description": "Phase lag of ``b`` behind ``a`` in degrees (-180, 180], for sinusoids at ``frequency``.",
+          "required": [
+            {
+              "name": "time",
+              "keywordOnly": false
+            },
+            {
+              "name": "a",
+              "keywordOnly": false
+            },
+            {
+              "name": "b",
+              "keywordOnly": false
+            },
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import phase_difference"
+        },
+        {
+          "name": "phase_from_delay",
+          "kind": "callable",
+          "signature": "(delay: Any, frequency: Any) -> labplotlib.measurement.Measurement",
+          "description": "Phase lag in degrees, 360 \u00b7 frequency \u00b7 delay, propagating any uncertainties.",
+          "required": [
+            {
+              "name": "delay",
+              "keywordOnly": false
+            },
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import phase_from_delay"
+        },
+        {
+          "name": "phase_from_lissajous",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float]) -> float",
+          "description": "Phase difference in degrees (0 to 180) between two sinusoids, from their XY ellipse.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import phase_from_lissajous"
+        },
+        {
+          "name": "resonance",
+          "kind": "callable",
+          "signature": "(frequency: Sequence[float], response: Sequence[float], *, level: float = np.float64(0.7071067811865475)) -> labplotlib.electronics.Resonance",
+          "description": "Resonant frequency and Q factor of a peak in a linear amplitude response.",
+          "required": [
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            },
+            {
+              "name": "response",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "level",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import resonance"
+        },
+        {
+          "name": "rise_time",
+          "kind": "callable",
+          "signature": "(t: Sequence[float], y: Sequence[float], low: float = 0.1, high: float = 0.9, *, initial: float | None = None, final: float | None = None) -> float",
+          "description": "Time for a step to go from ``low`` to ``high`` of its swing (10\u201390% by default).",
+          "required": [
+            {
+              "name": "t",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "low",
+              "keywordOnly": false
+            },
+            {
+              "name": "high",
+              "keywordOnly": false
+            },
+            {
+              "name": "initial",
+              "keywordOnly": true
+            },
+            {
+              "name": "final",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import rise_time"
+        },
+        {
+          "name": "rolloff_slope",
+          "kind": "callable",
+          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], f_min: float, f_max: float) -> labplotlib.measurement.Measurement",
+          "description": "Slope in dB per decade from a straight-line fit of dB against log10(frequency).",
+          "required": [
+            {
+              "name": "frequency",
+              "keywordOnly": false
+            },
+            {
+              "name": "gain_db",
+              "keywordOnly": false
+            },
+            {
+              "name": "f_min",
+              "keywordOnly": false
+            },
+            {
+              "name": "f_max",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import rolloff_slope"
+        },
+        {
+          "name": "time_constant",
+          "kind": "callable",
+          "signature": "(t: Sequence[float], y: Sequence[float], *, kind: Literal['decay', 'rise'] = 'decay', yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None) -> labplotlib.fitting.ModelFit",
+          "description": "Fit an RC exponential and return the :class:`ModelFit`; read ``fit.parameter(\"tau\")``.",
+          "required": [
+            {
+              "name": "t",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "kind",
+              "keywordOnly": true
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": true
+            },
+            {
+              "name": "p0",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import time_constant"
+        },
+        {
+          "name": "time_delay",
+          "kind": "callable",
+          "signature": "(time: Sequence[float], a: Sequence[float], b: Sequence[float]) -> float",
+          "description": "Delay of signal ``b`` relative to ``a`` (positive when b lags), by cross-correlation.",
+          "required": [
+            {
+              "name": "time",
+              "keywordOnly": false
+            },
+            {
+              "name": "a",
+              "keywordOnly": false
+            },
+            {
+              "name": "b",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import time_delay"
         }
       ]
     },
     {
-      "name": "scatter_plot",
-      "signature": "(x: Sequence[float], y: Sequence[float], c: Optional[Sequence[float]] = None, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, marker: str = 'o', cmap: Union[str, matplotlib.colors.Colormap, NoneType] = None, colorbar: bool = False, colorbar_label: Optional[str] = None, vmin: Optional[float] = None, vmax: Optional[float] = None, xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
-      "description": "Scatter points, optionally coloured by ``c`` with a colormap and colourbar.",
-      "required": [
+      "id": "dimensions",
+      "label": "Dimensions",
+      "entries": [
         {
-          "name": "x",
-          "keywordOnly": false
-        },
-        {
-          "name": "y",
-          "keywordOnly": false
+          "name": "Unit",
+          "kind": "callable",
+          "signature": "(name: str, symbol: str, dimensions: Sequence[numbers.Real]) -> None",
+          "description": "A unit's dimensions in order: m, s, kg, A, K, mol, cd.",
+          "required": [
+            {
+              "name": "name",
+              "keywordOnly": false
+            },
+            {
+              "name": "symbol",
+              "keywordOnly": false
+            },
+            {
+              "name": "dimensions",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib import Unit"
         }
       ]
     },
     {
-      "name": "scatter_with_bands",
-      "signature": "(x: Sequence[float], y: Sequence[float], title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, yerr: Union[float, Sequence[float], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, use_errors: bool = True, confidence_band: bool = True, prediction_band: bool = True, confidence_level: float = 0.95, confidence_uncertainty: Union[float, Sequence[float], NoneType] = None, prediction_uncertainty: Union[float, Sequence[float], NoneType] = None, fit_range: Optional[Tuple[float, float]] = None, show_stats: bool = False, label: str = 'data', color: Optional[str] = None, fit_color: Optional[str] = None, marker: str = 'o', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
-      "description": "Plot a linear fit with pointwise confidence and prediction bands.",
-      "required": [
+      "id": "methods",
+      "label": "Methods",
+      "entries": [
         {
-          "name": "x",
-          "keywordOnly": false
+          "name": "PolynomialFit",
+          "kind": "callable",
+          "signature": "(coefficients: numpy.ndarray, residuals: numpy.ndarray, r_squared: float | None, chi_squared: float | None, reduced_chi_squared: float | None, p_value: float | None = None, dof: int | None = None) -> None",
+          "description": "Fit results; coefficients are ordered from highest power to constant.",
+          "required": [
+            {
+              "name": "coefficients",
+              "keywordOnly": false
+            },
+            {
+              "name": "residuals",
+              "keywordOnly": false
+            },
+            {
+              "name": "r_squared",
+              "keywordOnly": false
+            },
+            {
+              "name": "chi_squared",
+              "keywordOnly": false
+            },
+            {
+              "name": "reduced_chi_squared",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "p_value",
+              "keywordOnly": false
+            },
+            {
+              "name": "dof",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import PolynomialFit"
         },
         {
-          "name": "y",
-          "keywordOnly": false
+          "name": "chi_squared",
+          "kind": "callable",
+          "signature": "(y_obs, y_exp, y_err)",
+          "description": "Compute the chi-squared statistic for observed and expected data with errors.",
+          "required": [
+            {
+              "name": "y_obs",
+              "keywordOnly": false
+            },
+            {
+              "name": "y_exp",
+              "keywordOnly": false
+            },
+            {
+              "name": "y_err",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.methods import chi_squared"
+        },
+        {
+          "name": "k_means",
+          "kind": "callable",
+          "signature": "(X, k, max_iters=100)",
+          "description": "Perform k-means clustering on the dataset X.",
+          "required": [
+            {
+              "name": "X",
+              "keywordOnly": false
+            },
+            {
+              "name": "k",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "max_iters",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib.methods import k_means"
+        },
+        {
+          "name": "p_value_chi_squared",
+          "kind": "callable",
+          "signature": "(y_obs, y_exp, y_err, dof=1)",
+          "description": "Compute the p-value for the chi-squared statistic with the given degrees of freedom.",
+          "required": [
+            {
+              "name": "y_obs",
+              "keywordOnly": false
+            },
+            {
+              "name": "y_exp",
+              "keywordOnly": false
+            },
+            {
+              "name": "y_err",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "dof",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib.methods import p_value_chi_squared"
+        },
+        {
+          "name": "polynomial_fit",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, yerr: float | Sequence[float] | None = None) -> labplotlib.methods.PolynomialFit",
+          "description": "Fit y vs x, optionally weighting by independent y standard deviations.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degree",
+              "keywordOnly": false
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import polynomial_fit"
+        },
+        {
+          "name": "reduced_chi_squared",
+          "kind": "callable",
+          "signature": "(y_obs, y_exp, y_err, dof)",
+          "description": "Compute the reduced chi-squared statistic for observed and expected data with errors.",
+          "required": [
+            {
+              "name": "y_obs",
+              "keywordOnly": false
+            },
+            {
+              "name": "y_exp",
+              "keywordOnly": false
+            },
+            {
+              "name": "y_err",
+              "keywordOnly": false
+            },
+            {
+              "name": "dof",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [],
+          "importStatement": "from labplotlib.methods import reduced_chi_squared"
         }
       ]
     },
     {
-      "name": "scatter_with_fit",
-      "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, label_slope: bool = True, label_intercept: bool = True, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, yerr: Union[float, Sequence[float], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, use_errors: bool = True, model: Optional[Callable[..., Any]] = None, p0: Optional[Sequence[float]] = None, show_stats: bool = False, label: str = 'data', color: Optional[str] = None, fit_color: Optional[str] = None, marker: str = 'o', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
-      "description": "Plot measurements and a fit (polynomial, or ``model`` when given).",
-      "required": [
+      "id": "styling",
+      "label": "Styling",
+      "entries": [
         {
-          "name": "x",
-          "keywordOnly": false
+          "name": "add_colorbar",
+          "kind": "callable",
+          "signature": "(fig: matplotlib.figure.Figure, ax: matplotlib.axes._axes.Axes, mappable: matplotlib.colorizer._ScalarMappable, label: str | None = None) -> matplotlib.colorbar.Colorbar",
+          "description": "Attach a colourbar for ``mappable`` to ``ax``, optionally labelled.",
+          "required": [
+            {
+              "name": "fig",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": false
+            },
+            {
+              "name": "mappable",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "label",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import add_colorbar"
         },
         {
-          "name": "y",
-          "keywordOnly": false
+          "name": "apply_theme",
+          "kind": "callable",
+          "signature": "(font_family: str = 'Noto Sans') -> None",
+          "description": "Apply the library's Seaborn theme globally with the selected font family.",
+          "required": [],
+          "optional": [
+            {
+              "name": "font_family",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import apply_theme"
+        },
+        {
+          "name": "finish_plot",
+          "kind": "callable",
+          "signature": "(fig: matplotlib.figure.Figure, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, *, dpi: float | None = None) -> matplotlib.figure.Figure",
+          "description": "Tidy the layout, optionally save the figure, optionally show it,",
+          "required": [
+            {
+              "name": "fig",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "dpi",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from labplotlib import finish_plot"
+        },
+        {
+          "name": "get_cmap",
+          "kind": "callable",
+          "signature": "(cmap: str | matplotlib.colors.Colormap | None = None) -> matplotlib.colors.Colormap",
+          "description": "Resolve a Seaborn/Matplotlib colormap name or object; ``None`` gives ``DEFAULT_CMAP``.",
+          "required": [],
+          "optional": [
+            {
+              "name": "cmap",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import get_cmap"
+        },
+        {
+          "name": "style_axis",
+          "kind": "callable",
+          "signature": "(ax: matplotlib.axes._axes.Axes, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None) -> None",
+          "description": "Set a bold title and axis labels on ``ax``.",
+          "required": [
+            {
+              "name": "ax",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from labplotlib import style_axis"
         }
       ]
     },
     {
-      "name": "scatter_with_residuals",
-      "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, label_slope: bool = True, figsize: Tuple[float, float] = (8, 7), *, axes: Optional[Tuple[matplotlib.axes._axes.Axes, matplotlib.axes._axes.Axes]] = None, yerr: Union[float, Sequence[float], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, use_errors: bool = True, model: Optional[Callable[..., Any]] = None, p0: Optional[Sequence[float]] = None, show_stats: bool = False, label: str = 'data', color: Optional[str] = None, fit_color: Optional[str] = None, marker: str = 'o', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
-      "description": "Plot a fit (polynomial, or ``model``) and its residuals (observed minus predicted).",
-      "required": [
+      "id": "units",
+      "label": "SI units",
+      "entries": [
         {
-          "name": "x",
-          "keywordOnly": false
+          "name": "ampere",
+          "kind": "value",
+          "expression": "ampere",
+          "description": "ampere",
+          "importStatement": "from labplotlib.dimensions import ampere"
         },
         {
-          "name": "y",
-          "keywordOnly": false
+          "name": "candela",
+          "kind": "value",
+          "expression": "candela",
+          "description": "candela",
+          "importStatement": "from labplotlib.dimensions import candela"
+        },
+        {
+          "name": "coulomb",
+          "kind": "value",
+          "expression": "coulomb",
+          "description": "coulomb",
+          "importStatement": "from labplotlib.dimensions import coulomb"
+        },
+        {
+          "name": "dimensionless",
+          "kind": "value",
+          "expression": "dimensionless",
+          "description": "dimensionless",
+          "importStatement": "from labplotlib.dimensions import dimensionless"
+        },
+        {
+          "name": "farad",
+          "kind": "value",
+          "expression": "farad",
+          "description": "farad",
+          "importStatement": "from labplotlib.dimensions import farad"
+        },
+        {
+          "name": "joule",
+          "kind": "value",
+          "expression": "joule",
+          "description": "joule",
+          "importStatement": "from labplotlib.dimensions import joule"
+        },
+        {
+          "name": "kelvin",
+          "kind": "value",
+          "expression": "kelvin",
+          "description": "kelvin",
+          "importStatement": "from labplotlib.dimensions import kelvin"
+        },
+        {
+          "name": "kilogram",
+          "kind": "value",
+          "expression": "kilogram",
+          "description": "kilogram",
+          "importStatement": "from labplotlib.dimensions import kilogram"
+        },
+        {
+          "name": "meter",
+          "kind": "value",
+          "expression": "meter",
+          "description": "metre",
+          "importStatement": "from labplotlib.dimensions import meter"
+        },
+        {
+          "name": "metre",
+          "kind": "value",
+          "expression": "metre",
+          "description": "metre",
+          "importStatement": "from labplotlib.dimensions import metre"
+        },
+        {
+          "name": "mole",
+          "kind": "value",
+          "expression": "mole",
+          "description": "mole",
+          "importStatement": "from labplotlib.dimensions import mole"
+        },
+        {
+          "name": "newton",
+          "kind": "value",
+          "expression": "newton",
+          "description": "newton",
+          "importStatement": "from labplotlib.dimensions import newton"
+        },
+        {
+          "name": "pascal",
+          "kind": "value",
+          "expression": "pascal",
+          "description": "pascal",
+          "importStatement": "from labplotlib.dimensions import pascal"
+        },
+        {
+          "name": "second",
+          "kind": "value",
+          "expression": "second",
+          "description": "second",
+          "importStatement": "from labplotlib.dimensions import second"
+        },
+        {
+          "name": "tesla",
+          "kind": "value",
+          "expression": "tesla",
+          "description": "tesla",
+          "importStatement": "from labplotlib.dimensions import tesla"
+        },
+        {
+          "name": "watt",
+          "kind": "value",
+          "expression": "watt",
+          "description": "watt",
+          "importStatement": "from labplotlib.dimensions import watt"
+        }
+      ]
+    },
+    {
+      "id": "constants",
+      "label": "Constants",
+      "entries": [
+        {
+          "name": "alpha",
+          "kind": "value",
+          "expression": "consts.alpha",
+          "description": "dimensionless; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "amu",
+          "kind": "value",
+          "expression": "consts.amu",
+          "description": "kilogram; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "atm",
+          "kind": "value",
+          "expression": "consts.atm",
+          "description": "pascal; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "bohr_radius",
+          "kind": "value",
+          "expression": "consts.bohr_radius",
+          "description": "metre; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "c",
+          "kind": "value",
+          "expression": "consts.c",
+          "description": "metre second^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "e",
+          "kind": "value",
+          "expression": "consts.e",
+          "description": "coulomb; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "eps0",
+          "kind": "value",
+          "expression": "consts.eps0",
+          "description": "metre^-3 kilogram^-1 second^4 ampere^2; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "ev",
+          "kind": "value",
+          "expression": "consts.ev",
+          "description": "joule; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "F",
+          "kind": "value",
+          "expression": "consts.F",
+          "description": "second ampere mole^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "g",
+          "kind": "value",
+          "expression": "consts.g",
+          "description": "metre second^-2; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "G",
+          "kind": "value",
+          "expression": "consts.G",
+          "description": "metre^3 kilogram^-1 second^-2; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "h",
+          "kind": "value",
+          "expression": "consts.h",
+          "description": "metre^2 kilogram second^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "hbar",
+          "kind": "value",
+          "expression": "consts.hbar",
+          "description": "metre^2 kilogram second^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "kb",
+          "kind": "value",
+          "expression": "consts.kb",
+          "description": "metre^2 kilogram second^-2 kelvin^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "me",
+          "kind": "value",
+          "expression": "consts.me",
+          "description": "kilogram; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "mn",
+          "kind": "value",
+          "expression": "consts.mn",
+          "description": "kilogram; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "mp",
+          "kind": "value",
+          "expression": "consts.mp",
+          "description": "kilogram; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "mu0",
+          "kind": "value",
+          "expression": "consts.mu0",
+          "description": "metre kilogram second^-2 ampere^-2; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "muB",
+          "kind": "value",
+          "expression": "consts.muB",
+          "description": "metre^2 ampere; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "Na",
+          "kind": "value",
+          "expression": "consts.Na",
+          "description": "mole^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "pi",
+          "kind": "value",
+          "expression": "consts.pi",
+          "description": "dimensionless; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "R",
+          "kind": "value",
+          "expression": "consts.R",
+          "description": "metre^2 kilogram second^-2 kelvin^-1 mole^-1; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "rydberg",
+          "kind": "value",
+          "expression": "consts.rydberg",
+          "description": "metre^-1; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "sigma",
+          "kind": "value",
+          "expression": "consts.sigma",
+          "description": "kilogram second^-3 kelvin^-4; SI 2019",
+          "importStatement": "from labplotlib import consts"
+        },
+        {
+          "name": "zero_celsius",
+          "kind": "value",
+          "expression": "consts.zero_celsius",
+          "description": "kelvin; CODATA 2018",
+          "importStatement": "from labplotlib import consts"
         }
       ]
     }

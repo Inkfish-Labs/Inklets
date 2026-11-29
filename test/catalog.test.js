@@ -1,6 +1,8 @@
 "use strict";
 
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 const test = require("node:test");
 const { functionSnippet } = require("../src/catalog");
 const catalog = require("../src/default-catalog.json");
@@ -31,15 +33,32 @@ test("function snippets support functions without required arguments", () => {
     assert.deepEqual(snippet.parts, [["text", "plot("], ["text", ")"], ["tabstop", 0]]);
 });
 
-test("bundled catalog contains usable symbols and plotting functions", () => {
-    assert.equal(catalog.version, "0.12.0");
+test("function snippets include selected optional arguments as keywords", () => {
+    const snippet = functionSnippet({ SnippetString: Snippet }, {
+        name: "plot",
+        required: [{ name: "x", keywordOnly: false }],
+        optional: [{ name: "color", keywordOnly: false }, { name: "ax", keywordOnly: true }]
+    }, ["ax", "color"]);
+    assert.deepEqual(snippet.parts, [
+        ["text", "plot("], ["placeholder", "x", 1], ["text", ", "],
+        ["text", "color="], ["placeholder", "color", 2], ["text", ", "],
+        ["text", "ax="], ["placeholder", "ax", 3], ["text", ")"], ["tabstop", 0]
+    ]);
+});
+
+test("bundled catalog matches the pinned OctoPy release and includes API categories", () => {
+    assert.equal(catalog.version, "0.16.0");
+    assert.equal(catalog.sourceCommit, "2ba1cdbfb4d37f6107db122e274fb97d5c5a7940");
     assert.equal(catalog.symbols.length, 167);
-    assert.equal(catalog.functions.length, 8);
-    assert.deepEqual(catalog.symbols.find((item) => item.name === "sigma"), { name: "sigma", value: "σ" });
-    assert.deepEqual(catalog.symbols.find((item) => item.name === "cubed"), { name: "cubed", value: "³" });
+    assert.deepEqual(catalog.categories.map((category) => category.id), [
+        "plotting", "fitting", "measurement", "electronics", "dimensions",
+        "methods", "styling", "units", "constants"
+    ]);
+    assert.equal(catalog.symbols.find((item) => item.name === "sigma").value, "σ");
+    assert.equal(catalog.symbols.find((item) => item.name === "cubed").value, "³");
     assert.equal(catalog.symbols.some((item) => item.name === "superscript_three_3"), false);
-    assert.deepEqual(catalog.symbols.find((item) => item.name === "plus_minus"), { name: "plus_minus", value: "±" });
-    assert.deepEqual(catalog.symbols.find((item) => item.name === "pm"), { name: "pm", value: "±" });
+    assert.equal(catalog.symbols.find((item) => item.name === "plus_minus").value, "±");
+    assert.equal(catalog.symbols.find((item) => item.name === "pm").value, "±");
     assert.deepEqual(
         catalog.symbols.filter((item) => item.name.startsWith("planet_")).map((item) => item.name),
         [
@@ -66,21 +85,45 @@ test("bundled catalog contains usable symbols and plotting functions", () => {
             "greek_final_sigma"
         ]
     );
-    assert.deepEqual(catalog.symbols.find((item) => item.name === "planet_sun"), {
-        name: "planet_sun",
-        value: "☉"
-    });
-    assert.deepEqual(
-        catalog.functions.find((item) => item.name === "line_plot").required.map((item) => item.name),
-        ["x", "y"]
-    );
-    for (const item of catalog.functions) {
-        assert.equal(typeof item.signature, "string");
-        assert.equal(typeof item.description, "string");
-        assert.ok(Array.isArray(item.required));
-        for (const parameter of item.required) {
-            assert.equal(typeof parameter.name, "string");
-            assert.equal(typeof parameter.keywordOnly, "boolean");
+    assert.equal(catalog.symbols.find((item) => item.name === "planet_sun").value, "☉");
+
+    const entry = (categoryId, name) =>
+        catalog.categories.find((category) => category.id === categoryId)
+            .entries.find((item) => item.name === name);
+    assert.deepEqual(entry("plotting", "line_plot").required.map((item) => item.name), ["x", "y"]);
+    assert.ok(entry("plotting", "line_plot").optional.some((item) => item.name === "color"));
+    assert.equal(entry("measurement", "Measurement").kind, "callable");
+    assert.equal(entry("units", "metre").expression, "metre");
+    assert.equal(entry("constants", "c").expression, "consts.c");
+    for (const category of catalog.categories) {
+        for (const item of category.entries) {
+            assert.equal(typeof item.name, "string");
+            assert.equal(typeof item.importStatement, "string");
+            if (item.kind === "callable") {
+                assert.equal(typeof item.signature, "string");
+                assert.equal(typeof item.description, "string");
+                assert.ok(Array.isArray(item.required));
+                assert.ok(Array.isArray(item.optional));
+                for (const parameter of [...item.required, ...item.optional]) {
+                    assert.equal(typeof parameter.name, "string");
+                    assert.equal(typeof parameter.keywordOnly, "boolean");
+                }
+            } else {
+                assert.equal(typeof item.expression, "string");
+            }
         }
     }
+
+    const generator = fs.readFileSync(path.join(__dirname, "..", "src", "catalog.py"), "utf8");
+    const readme = fs.readFileSync(path.join(__dirname, "..", "README.md"), "utf8");
+    const notice = fs.readFileSync(path.join(__dirname, "..", "LICENSE.md"), "utf8");
+    const workflow = fs.readFileSync(
+        path.join(__dirname, "..", ".github", "workflows", "publish.yml"),
+        "utf8"
+    );
+    assert.match(generator, new RegExp(`PINNED_VERSION = "${catalog.version}"`));
+    assert.match(generator, new RegExp(`SOURCE_COMMIT = "${catalog.sourceCommit}"`));
+    assert.match(readme, new RegExp(`catalog is generated from OctoPy ${catalog.version}`));
+    assert.match(notice, new RegExp(`generated from OctoPy ${catalog.version}`));
+    assert.match(workflow, new RegExp(`ref: ${catalog.sourceCommit}`));
 });

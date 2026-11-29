@@ -1,14 +1,14 @@
 {
-  "name": "labplotlib-sidebar",
-  "displayName": "LabPlotLib Sidebar",
-  "icon": "media/labplotlib-logo-clear.png",
-  "description": "Browse and insert LabPlotLib symbols and plotting calls.",
-  "version": "0.1.6",
-  "publisher": "labplotlib",
+  "name": "inklets",
+  "displayName": "Inklets",
+  "icon": "media/inkfish-labs-logo-clear-alt.png",
+  "description": "A plotting-first catalogue for browsing and inserting the OctoPy API.",
+  "version": "0.2.0",
+  "publisher": "inkfish-labs",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
-    "url": "https://github.com/labplotlib/labplotlib-snippets.git"
+    "url": "https://github.com/inkfish-labs/inklets.git"
   },
   "engines": {
     "vscode": "^1.85.0"
@@ -23,24 +23,40 @@
     }
   },
   "main": "./src/extension.js",
-  "activationEvents": ["onView:labplotlib.catalog"],
+  "activationEvents": [
+    "onView:octopy.catalog",
+    "onCommand:octopy.refreshCatalog",
+    "onCommand:octopy.useBundledCatalog"
+  ],
   "contributes": {
+    "commands": [
+      {
+        "command": "octopy.refreshCatalog",
+        "title": "OctoPy: Refresh Catalogue from Current Python Installation",
+        "category": "OctoPy"
+      },
+      {
+        "command": "octopy.useBundledCatalog",
+        "title": "OctoPy: Use Packaged Catalogue",
+        "category": "OctoPy"
+      }
+    ],
     "viewsContainers": {
       "activitybar": [
         {
-          "id": "labplotlib",
-          "title": "LabPlotLib",
-          "icon": "media/labplotlib-logo-bw.png"
+          "id": "octopy",
+          "title": "OctoPy",
+          "icon": "media/inkfish-labs-logo-clear-alt.png"
         }
       ]
     },
     "views": {
-      "labplotlib": [
+      "octopy": [
         {
           "type": "webview",
-          "id": "labplotlib.catalog",
-          "name": "Symbols and plots",
-          "icon": "media/labplotlib-logo-clear.png"
+          "id": "octopy.catalog",
+          "name": "Plotting catalogue",
+          "icon": "media/inkfish-labs-logo-clear-alt.png"
         }
       ]
     }

@@ -1,16 +1,26 @@
 "use strict";
 
-function functionSnippet(vscode, item) {
+function functionSnippet(vscode, item, optionalNames = [], importStatement) {
     const snippet = new vscode.SnippetString();
+    if (importStatement) {
+        snippet.appendText(`${importStatement}\n`);
+    }
     snippet.appendText(`${item.name}(`);
-    item.required.forEach((parameter, index) => {
-        if (index) {
+    let index = 0;
+    const argumentsToInsert = [
+        ...item.required.map((parameter) => ({ ...parameter, optional: false })),
+        ...(item.optional || [])
+            .filter((parameter) => optionalNames.includes(parameter.name))
+            .map((parameter) => ({ ...parameter, optional: true }))
+    ];
+    argumentsToInsert.forEach((parameter) => {
+        if (index > 0) {
             snippet.appendText(", ");
         }
-        if (parameter.keywordOnly) {
+        if (parameter.keywordOnly || parameter.optional) {
             snippet.appendText(`${parameter.name}=`);
         }
-        snippet.appendPlaceholder(parameter.name, index + 1);
+        snippet.appendPlaceholder(parameter.name, ++index);
     });
     snippet.appendText(")");
     snippet.appendTabstop(0);
