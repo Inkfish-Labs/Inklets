@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 PINNED_VERSION = "0.16.0"
-SOURCE_COMMIT = "2ba1cdbfb4d37f6107db122e274fb97d5c5a7940"
+SOURCE_COMMIT = "754c70fa9ade09ef0e2fdc51bcece7bbf69758b6"
 CATALOG_PATH = Path(__file__).with_name("default-catalog.json")
 API_MODULES = (
     ("plotting", "Plotting"),
