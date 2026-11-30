@@ -1,8 +1,8 @@
 # Third-party notices
 
-The bundled default catalog is generated from LabPlotLib 0.16.0 at commit
+The bundled default catalog is generated from OctoPy 0.16.0 at commit
 2ba1cdbfb4d37f6107db122e274fb97d5c5a7940:
-https://github.com/LabPlotLib/LabPlotLib/tree/2ba1cdbfb4d37f6107db122e274fb97d5c5a7940
+https://github.com/OctoPy/OctoPy/tree/2ba1cdbfb4d37f6107db122e274fb97d5c5a7940
 
 MIT License
 

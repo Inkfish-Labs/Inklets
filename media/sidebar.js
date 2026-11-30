@@ -190,8 +190,8 @@ function receiveCatalog(message) {
     const preferred = catalog.categories.find((category) => category.id === "plotting");
     apiCategory.value = preferred ? "plotting" : catalog.categories[0]?.id || "";
     status.textContent = message.source === "installed"
-        ? `Installed LabPlotLib ${catalog.version}`
-        : `Packaged LabPlotLib ${catalog.version}`;
+        ? `Installed OctoPy ${catalog.version}`
+        : `Packaged OctoPy ${catalog.version}`;
     renderApi();
 }
 

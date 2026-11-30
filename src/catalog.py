@@ -62,7 +62,7 @@ def build_catalog(*, require_pin=True):
     version = getattr(package, "__version__", "unknown")
     if require_pin and version != PINNED_VERSION:
         raise RuntimeError(
-            f"Expected LabPlotLib {PINNED_VERSION}, found {version}; "
+            f"Expected OctoPy {PINNED_VERSION}, found {version}; "
             "update the catalog pin before regenerating."
         )
 
