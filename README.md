@@ -1,4 +1,4 @@
-# OctoPy Sidebar
+# Inklets: OctoPy snippets
 
 A VS Code activity-bar sidebar for a plotting-first OctoPy catalogue. Each
 card shows a small SVG plot preview, the function name, required and optional

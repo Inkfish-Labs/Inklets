@@ -5,7 +5,7 @@
   "description": "A plotting-first catalogue for browsing and inserting the OctoPy API.",
   "version": "0.2.1",
   "publisher": "inkfish-labs",
-  "license": "UNLICENSED",
+  "license": "MIT LICENSE",
   "repository": {
     "type": "git",
     "url": "https://github.com/inkfish-labs/inklets.git"
