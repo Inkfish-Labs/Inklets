@@ -36,7 +36,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: inkfish-labs/octopy
-          ref: 2ba1cdbfb4d37f6107db122e274fb97d5c5a7940
+          ref: 754c70fa9ade09ef0e2fdc51bcece7bbf69758b6
           path: octopy-source
 
       - name: Install pinned OctoPy
