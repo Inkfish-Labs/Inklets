@@ -1,8 +1,8 @@
 # Third-party notices
 
-The bundled default catalog is generated from OctoPy 0.16.0 at commit
-2ba1cdbfb4d37f6107db122e274fb97d5c5a7940:
-https://github.com/OctoPy/OctoPy/tree/2ba1cdbfb4d37f6107db122e274fb97d5c5a7940
+The bundled default catalog is generated from OctoPy 0.18.0 at commit
+b993997c85093142412d7c8a5714a9b400c75b51:
+https://github.com/Inkfish-Labs/OctoPy/tree/b993997c85093142412d7c8a5714a9b400c75b51
 
 MIT License
 

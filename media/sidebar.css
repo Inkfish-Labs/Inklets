@@ -77,6 +77,19 @@ h2 {
     align-self: start;
     color: var(--vscode-charts-blue);
 }
+.symbol-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    color: var(--vscode-charts-blue);
+    font-size: 2em;
+}
+.symbol-format {
+    margin-top: 6px;
+    padding: 2px 5px;
+    font-size: 0.8em;
+}
 .plot-preview .axis, .plot-preview .guide {
     fill: none;
     stroke: var(--vscode-descriptionForeground);
@@ -102,6 +115,12 @@ h2 {
 .plot-preview .block {
     fill: var(--vscode-editorWidget-background);
     stroke: var(--vscode-descriptionForeground);
+}
+.plot-preview .preview-symbol {
+    fill: currentColor;
+    font-family: var(--vscode-editor-font-family);
+    font-size: 20px;
+    font-weight: 600;
 }
 .api-body {
     min-width: 0;

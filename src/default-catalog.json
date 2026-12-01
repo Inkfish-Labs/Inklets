@@ -1,6 +1,6 @@
 {
-  "version": "0.16.0",
-  "sourceCommit": "2ba1cdbfb4d37f6107db122e274fb97d5c5a7940",
+  "version": "0.18.0",
+  "sourceCommit": "b993997c85093142412d7c8a5714a9b400c75b51",
   "symbols": [
     {
       "name": "set_empty",
@@ -954,6 +954,93 @@
           "importStatement": "from octopy import bode_plot"
         },
         {
+          "name": "contour_plot",
+          "kind": "callable",
+          "signature": "(z: Sequence[Sequence[float]], x: Sequence[float] | None = None, y: Sequence[float] | None = None, levels: int | Sequence[float] = 10, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, filled: bool = True, labels: bool = False, cmap: str | matplotlib.colors.Colormap | None = None, colorbar: bool = True, colorbar_label: str | None = None, vmin: float | None = None, vmax: float | None = None) -> matplotlib.figure.Figure",
+          "description": "Plot contours of a scalar field measured on a rectangular grid.",
+          "required": [
+            {
+              "name": "z",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            },
+            {
+              "name": "levels",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "filled",
+              "keywordOnly": true
+            },
+            {
+              "name": "labels",
+              "keywordOnly": true
+            },
+            {
+              "name": "cmap",
+              "keywordOnly": true
+            },
+            {
+              "name": "colorbar",
+              "keywordOnly": true
+            },
+            {
+              "name": "colorbar_label",
+              "keywordOnly": true
+            },
+            {
+              "name": "vmin",
+              "keywordOnly": true
+            },
+            {
+              "name": "vmax",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import contour_plot"
+        },
+        {
           "name": "errorbar_plot",
           "kind": "callable",
           "signature": "(x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str = 'o', capsize: float = 3, xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
@@ -1037,6 +1124,156 @@
           "importStatement": "from octopy import errorbar_plot"
         },
         {
+          "name": "heatmap_plot",
+          "kind": "callable",
+          "signature": "(z: Sequence[Sequence[float]], x: Sequence[float] | None = None, y: Sequence[float] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, cmap: str | matplotlib.colors.Colormap | None = None, colorbar: bool = True, colorbar_label: str | None = None, vmin: float | None = None, vmax: float | None = None, origin: Literal['upper', 'lower'] = 'lower') -> matplotlib.figure.Figure",
+          "description": "Plot regularly sampled two-dimensional detector or field data.",
+          "required": [
+            {
+              "name": "z",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "cmap",
+              "keywordOnly": true
+            },
+            {
+              "name": "colorbar",
+              "keywordOnly": true
+            },
+            {
+              "name": "colorbar_label",
+              "keywordOnly": true
+            },
+            {
+              "name": "vmin",
+              "keywordOnly": true
+            },
+            {
+              "name": "vmax",
+              "keywordOnly": true
+            },
+            {
+              "name": "origin",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import heatmap_plot"
+        },
+        {
+          "name": "histogram_plot",
+          "kind": "callable",
+          "signature": "(values: Sequence[float], bins: int | str | Sequence[float] = 'auto', title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, density: bool = False, cumulative: bool = False, alpha: float = 0.8) -> matplotlib.figure.Figure",
+          "description": "Plot a count or probability-density histogram of repeated measurements.",
+          "required": [
+            {
+              "name": "values",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "bins",
+              "keywordOnly": false
+            },
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "density",
+              "keywordOnly": true
+            },
+            {
+              "name": "cumulative",
+              "keywordOnly": true
+            },
+            {
+              "name": "alpha",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import histogram_plot"
+        },
+        {
           "name": "line_plot",
           "kind": "callable",
           "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str | None = None, linestyle: str = '-', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
@@ -1110,6 +1347,73 @@
             }
           ],
           "importStatement": "from octopy import line_plot"
+        },
+        {
+          "name": "polar_plot",
+          "kind": "callable",
+          "signature": "(angle: Sequence[float], radius: Sequence[float], title: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, degrees: bool = True, label: str | None = None, color: str | None = None, marker: str | None = None, linestyle: str = '-', radial_label: str | None = None) -> matplotlib.figure.Figure",
+          "description": "Plot an angular response or polar radiation pattern.",
+          "required": [
+            {
+              "name": "angle",
+              "keywordOnly": false
+            },
+            {
+              "name": "radius",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "title",
+              "keywordOnly": false
+            },
+            {
+              "name": "filename",
+              "keywordOnly": false
+            },
+            {
+              "name": "save_directory",
+              "keywordOnly": false
+            },
+            {
+              "name": "show",
+              "keywordOnly": false
+            },
+            {
+              "name": "figsize",
+              "keywordOnly": false
+            },
+            {
+              "name": "ax",
+              "keywordOnly": true
+            },
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            },
+            {
+              "name": "label",
+              "keywordOnly": true
+            },
+            {
+              "name": "color",
+              "keywordOnly": true
+            },
+            {
+              "name": "marker",
+              "keywordOnly": true
+            },
+            {
+              "name": "linestyle",
+              "keywordOnly": true
+            },
+            {
+              "name": "radial_label",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import polar_plot"
         },
         {
           "name": "scatter_plot",
@@ -1209,7 +1513,7 @@
         {
           "name": "scatter_with_bands",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, confidence_band: bool = True, prediction_band: bool = True, confidence_level: float = 0.95, confidence_uncertainty: float | Sequence[float] | None = None, prediction_uncertainty: float | Sequence[float] | None = None, fit_range: Tuple[float, float] | None = None, show_stats: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, confidence_band: bool = True, prediction_band: bool = True, confidence_level: float = 0.95, confidence_uncertainty: float | Sequence[float] | None = None, prediction_uncertainty: float | Sequence[float] | None = None, fit_range: Tuple[float, float] | None = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
           "description": "Plot a linear fit with pointwise confidence and prediction bands.",
           "required": [
             {
@@ -1295,6 +1599,10 @@
               "keywordOnly": true
             },
             {
+              "name": "print_summary",
+              "keywordOnly": true
+            },
+            {
               "name": "label",
               "keywordOnly": true
             },
@@ -1324,7 +1632,7 @@
         {
           "name": "scatter_with_fit",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, label_intercept: bool = True, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, label_intercept: bool = True, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: str | Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
           "description": "Plot measurements and a fit (polynomial, or ``model`` when given).",
           "required": [
             {
@@ -1406,6 +1714,10 @@
               "keywordOnly": true
             },
             {
+              "name": "print_summary",
+              "keywordOnly": true
+            },
+            {
               "name": "label",
               "keywordOnly": true
             },
@@ -1435,7 +1747,7 @@
         {
           "name": "scatter_with_residuals",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, figsize: Tuple[float, float] = (8, 7), *, axes: Tuple[matplotlib.axes._axes.Axes, matplotlib.axes._axes.Axes] | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, figsize: Tuple[float, float] = (8, 7), *, axes: Tuple[matplotlib.axes._axes.Axes, matplotlib.axes._axes.Axes] | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: str | Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
           "description": "Plot a fit (polynomial, or ``model``) and its residuals (observed minus predicted).",
           "required": [
             {
@@ -1510,6 +1822,10 @@
             },
             {
               "name": "show_stats",
+              "keywordOnly": true
+            },
+            {
+              "name": "print_summary",
               "keywordOnly": true
             },
             {
@@ -1601,6 +1917,45 @@
           "importStatement": "from octopy import ModelFit"
         },
         {
+          "name": "PolynomialFit",
+          "kind": "callable",
+          "signature": "(coefficients: numpy.ndarray, residuals: numpy.ndarray, r_squared: float | None, chi_squared: float | None, reduced_chi_squared: float | None, p_value: float | None = None, dof: int | None = None) -> None",
+          "description": "Fit results; coefficients are ordered from highest power to constant.",
+          "required": [
+            {
+              "name": "coefficients",
+              "keywordOnly": false
+            },
+            {
+              "name": "residuals",
+              "keywordOnly": false
+            },
+            {
+              "name": "r_squared",
+              "keywordOnly": false
+            },
+            {
+              "name": "chi_squared",
+              "keywordOnly": false
+            },
+            {
+              "name": "reduced_chi_squared",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "p_value",
+              "keywordOnly": false
+            },
+            {
+              "name": "dof",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from octopy import PolynomialFit"
+        },
+        {
           "name": "diode",
           "kind": "callable",
           "signature": "(voltage, i_s, n_vt)",
@@ -1675,9 +2030,56 @@
           "importStatement": "from octopy import exponential_rise"
         },
         {
+          "name": "fit_data",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], model: str | Callable[..., Any] | None = None, degree: int = 1, yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000, print_summary: bool = False) -> octopy.fitting.PolynomialFit | octopy.fitting.ModelFit",
+          "description": "Fit data with a polynomial or a callable/built-in named model.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "model",
+              "keywordOnly": false
+            },
+            {
+              "name": "degree",
+              "keywordOnly": false
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": false
+            },
+            {
+              "name": "p0",
+              "keywordOnly": false
+            },
+            {
+              "name": "bounds",
+              "keywordOnly": true
+            },
+            {
+              "name": "maxfev",
+              "keywordOnly": true
+            },
+            {
+              "name": "print_summary",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import fit_data"
+        },
+        {
           "name": "fit_model",
           "kind": "callable",
-          "signature": "(model: Callable[..., Any], x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000) -> octopy.fitting.ModelFit",
+          "signature": "(model: Callable[..., Any], x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000, print_summary: bool = False) -> octopy.fitting.ModelFit",
           "description": "Fit ``model(x, *parameters)`` to y by (weighted) least squares.",
           "required": [
             {
@@ -1708,6 +2110,10 @@
             },
             {
               "name": "maxfev",
+              "keywordOnly": true
+            },
+            {
+              "name": "print_summary",
               "keywordOnly": true
             }
           ],
@@ -1758,6 +2164,33 @@
           "importStatement": "from octopy import gaussian"
         },
         {
+          "name": "linear_fit",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | None = None, *, print_summary: bool = False) -> octopy.fitting.PolynomialFit",
+          "description": "Fit ``y = gradient * x + intercept``.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "yerr",
+              "keywordOnly": false
+            },
+            {
+              "name": "print_summary",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import linear_fit"
+        },
+        {
           "name": "lorentzian",
           "kind": "callable",
           "signature": "(x, amplitude, center, width, offset)",
@@ -1786,6 +2219,37 @@
           ],
           "optional": [],
           "importStatement": "from octopy import lorentzian"
+        },
+        {
+          "name": "polynomial_fit",
+          "kind": "callable",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, yerr: float | Sequence[float] | None = None, *, print_summary: bool = False) -> octopy.fitting.PolynomialFit",
+          "description": "Fit a polynomial, optionally weighting by independent y uncertainties.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            },
+            {
+              "name": "y",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degree",
+              "keywordOnly": false
+            },
+            {
+              "name": "yerr",
+              "keywordOnly": false
+            },
+            {
+              "name": "print_summary",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import polynomial_fit"
         },
         {
           "name": "power_law",
@@ -1845,58 +2309,97 @@
         {
           "name": "arccos",
           "kind": "callable",
-          "signature": "(x: Any) -> octopy.measurement.Measurement",
-          "description": "Inverse cosine, in radians; requires |value| < 1. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Inverse cosine; requires |value| <= 1. Returns a Measurement in radians unless ``degrees=True``, with first-order propagated uncertainty.",
           "required": [
             {
               "name": "x",
               "keywordOnly": false
             }
           ],
-          "optional": [],
-          "importStatement": "from octopy.measurement import arccos"
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import arccos"
         },
         {
           "name": "arcsin",
           "kind": "callable",
-          "signature": "(x: Any) -> octopy.measurement.Measurement",
-          "description": "Inverse sine, in radians; requires |value| < 1. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Inverse sine; requires |value| <= 1. Returns a Measurement in radians unless ``degrees=True``, with first-order propagated uncertainty.",
           "required": [
             {
               "name": "x",
               "keywordOnly": false
             }
           ],
-          "optional": [],
-          "importStatement": "from octopy.measurement import arcsin"
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import arcsin"
         },
         {
           "name": "arctan",
           "kind": "callable",
-          "signature": "(x: Any) -> octopy.measurement.Measurement",
-          "description": "Inverse tangent, in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Inverse tangent. Returns a Measurement in radians unless ``degrees=True``, with first-order propagated uncertainty.",
           "required": [
             {
               "name": "x",
               "keywordOnly": false
             }
           ],
-          "optional": [],
-          "importStatement": "from octopy.measurement import arctan"
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import arctan"
         },
         {
           "name": "cos",
           "kind": "callable",
-          "signature": "(x: Any) -> octopy.measurement.Measurement",
-          "description": "Cosine of an angle in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Cosine of an angle. Returns a Measurement with first-order propagated uncertainty; plain values are radians unless ``degrees=True``, and angle units are converted automatically. The result is dimensionless.",
           "required": [
             {
               "name": "x",
               "keywordOnly": false
             }
           ],
-          "optional": [],
-          "importStatement": "from octopy.measurement import cos"
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import cos"
+        },
+        {
+          "name": "cosh",
+          "kind": "callable",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Hyperbolic cosine of an angle. Returns a Measurement with first-order propagated uncertainty; plain values are radians unless ``degrees=True``, and angle units are converted automatically. The result is dimensionless.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import cosh"
         },
         {
           "name": "exp",
@@ -1943,16 +2446,40 @@
         {
           "name": "sin",
           "kind": "callable",
-          "signature": "(x: Any) -> octopy.measurement.Measurement",
-          "description": "Sine of an angle in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Sine of an angle. Returns a Measurement with first-order propagated uncertainty; plain values are radians unless ``degrees=True``, and angle units are converted automatically. The result is dimensionless.",
           "required": [
             {
               "name": "x",
               "keywordOnly": false
             }
           ],
-          "optional": [],
-          "importStatement": "from octopy.measurement import sin"
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import sin"
+        },
+        {
+          "name": "sinh",
+          "kind": "callable",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Hyperbolic sine of an angle. Returns a Measurement with first-order propagated uncertainty; plain values are radians unless ``degrees=True``, and angle units are converted automatically. The result is dimensionless.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import sinh"
         },
         {
           "name": "sqrt",
@@ -1971,16 +2498,40 @@
         {
           "name": "tan",
           "kind": "callable",
-          "signature": "(x: Any) -> octopy.measurement.Measurement",
-          "description": "Tangent of an angle in radians. Returns a Measurement with first-order propagated uncertainty; units are not carried over.",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Tangent of an angle. Returns a Measurement with first-order propagated uncertainty; plain values are radians unless ``degrees=True``, and angle units are converted automatically. The result is dimensionless.",
           "required": [
             {
               "name": "x",
               "keywordOnly": false
             }
           ],
-          "optional": [],
-          "importStatement": "from octopy.measurement import tan"
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import tan"
+        },
+        {
+          "name": "tanh",
+          "kind": "callable",
+          "signature": "(x: Any, *, degrees: bool = False) -> octopy.measurement.Measurement",
+          "description": "Hyperbolic tangent of an angle. Returns a Measurement with first-order propagated uncertainty; plain values are radians unless ``degrees=True``, and angle units are converted automatically. The result is dimensionless.",
+          "required": [
+            {
+              "name": "x",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "degrees",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import tanh"
         },
         {
           "name": "unpack_measurements",
@@ -2316,7 +2867,7 @@
         {
           "name": "Unit",
           "kind": "callable",
-          "signature": "(name: str, symbol: str, dimensions: Sequence[numbers.Real]) -> None",
+          "signature": "(name: str, symbol: str, dimensions: Sequence[numbers.Real], scale: numbers.Real = 1.0) -> None",
           "description": "A unit's dimensions in order: m, s, kg, A, K, mol, cd.",
           "required": [
             {
@@ -2332,7 +2883,12 @@
               "keywordOnly": false
             }
           ],
-          "optional": [],
+          "optional": [
+            {
+              "name": "scale",
+              "keywordOnly": false
+            }
+          ],
           "importStatement": "from octopy import Unit"
         }
       ]
@@ -2341,45 +2897,6 @@
       "id": "methods",
       "label": "Methods",
       "entries": [
-        {
-          "name": "PolynomialFit",
-          "kind": "callable",
-          "signature": "(coefficients: numpy.ndarray, residuals: numpy.ndarray, r_squared: float | None, chi_squared: float | None, reduced_chi_squared: float | None, p_value: float | None = None, dof: int | None = None) -> None",
-          "description": "Fit results; coefficients are ordered from highest power to constant.",
-          "required": [
-            {
-              "name": "coefficients",
-              "keywordOnly": false
-            },
-            {
-              "name": "residuals",
-              "keywordOnly": false
-            },
-            {
-              "name": "r_squared",
-              "keywordOnly": false
-            },
-            {
-              "name": "chi_squared",
-              "keywordOnly": false
-            },
-            {
-              "name": "reduced_chi_squared",
-              "keywordOnly": false
-            }
-          ],
-          "optional": [
-            {
-              "name": "p_value",
-              "keywordOnly": false
-            },
-            {
-              "name": "dof",
-              "keywordOnly": false
-            }
-          ],
-          "importStatement": "from octopy import PolynomialFit"
-        },
         {
           "name": "chi_squared",
           "kind": "callable",
@@ -2453,33 +2970,6 @@
           "importStatement": "from octopy.methods import p_value_chi_squared"
         },
         {
-          "name": "polynomial_fit",
-          "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, yerr: float | Sequence[float] | None = None) -> octopy.methods.PolynomialFit",
-          "description": "Fit y vs x, optionally weighting by independent y standard deviations.",
-          "required": [
-            {
-              "name": "x",
-              "keywordOnly": false
-            },
-            {
-              "name": "y",
-              "keywordOnly": false
-            }
-          ],
-          "optional": [
-            {
-              "name": "degree",
-              "keywordOnly": false
-            },
-            {
-              "name": "yerr",
-              "keywordOnly": false
-            }
-          ],
-          "importStatement": "from octopy import polynomial_fit"
-        },
-        {
           "name": "reduced_chi_squared",
           "kind": "callable",
           "signature": "(y_obs, y_exp, y_err, dof)",
@@ -2541,13 +3031,29 @@
         {
           "name": "apply_theme",
           "kind": "callable",
-          "signature": "(font_family: str = 'Noto Sans') -> None",
-          "description": "Apply the library's Seaborn theme globally with the selected font family.",
+          "signature": "(font_family: str = 'Noto Sans', *, preset: str = 'notebook', cmap: str | matplotlib.colors.Colormap | None = 'crest', palette: str | Sequence[Any] | None = None, rc: Mapping[str, Any] | None = None) -> None",
+          "description": "Apply a global Seaborn/Matplotlib theme.",
           "required": [],
           "optional": [
             {
               "name": "font_family",
               "keywordOnly": false
+            },
+            {
+              "name": "preset",
+              "keywordOnly": true
+            },
+            {
+              "name": "cmap",
+              "keywordOnly": true
+            },
+            {
+              "name": "palette",
+              "keywordOnly": true
+            },
+            {
+              "name": "rc",
+              "keywordOnly": true
             }
           ],
           "importStatement": "from octopy import apply_theme"
@@ -2587,7 +3093,7 @@
           "name": "get_cmap",
           "kind": "callable",
           "signature": "(cmap: str | matplotlib.colors.Colormap | None = None) -> matplotlib.colors.Colormap",
-          "description": "Resolve a Seaborn/Matplotlib colormap name or object; ``None`` gives ``DEFAULT_CMAP``.",
+          "description": "Resolve a colormap, using Matplotlib's current global colormap by default.",
           "required": [],
           "optional": [
             {
@@ -2596,6 +3102,67 @@
             }
           ],
           "importStatement": "from octopy import get_cmap"
+        },
+        {
+          "name": "quick_style",
+          "kind": "callable",
+          "signature": "(ax: matplotlib.axes._axes.Axes, *, preset: str = 'paper', cmap: str | matplotlib.colors.Colormap | None = 'crest', palette: str | Sequence[Any] | None = None, rc: Mapping[str, Any] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, legend: bool = True) -> matplotlib.axes._axes.Axes",
+          "description": "Apply a common theme and axis styling in one call.",
+          "required": [
+            {
+              "name": "ax",
+              "keywordOnly": false
+            }
+          ],
+          "optional": [
+            {
+              "name": "preset",
+              "keywordOnly": true
+            },
+            {
+              "name": "cmap",
+              "keywordOnly": true
+            },
+            {
+              "name": "palette",
+              "keywordOnly": true
+            },
+            {
+              "name": "rc",
+              "keywordOnly": true
+            },
+            {
+              "name": "title",
+              "keywordOnly": true
+            },
+            {
+              "name": "xlabel",
+              "keywordOnly": true
+            },
+            {
+              "name": "ylabel",
+              "keywordOnly": true
+            },
+            {
+              "name": "legend",
+              "keywordOnly": true
+            }
+          ],
+          "importStatement": "from octopy import quick_style"
+        },
+        {
+          "name": "show_plot",
+          "kind": "callable",
+          "signature": "(fig: matplotlib.figure.Figure | None = None) -> matplotlib.figure.Figure",
+          "description": "Display a figure, or the current figure when none is supplied.",
+          "required": [],
+          "optional": [
+            {
+              "name": "fig",
+              "keywordOnly": false
+            }
+          ],
+          "importStatement": "from octopy import show_plot"
         },
         {
           "name": "style_axis",
@@ -2638,6 +3205,13 @@
           "importStatement": "from octopy.dimensions import ampere"
         },
         {
+          "name": "becquerel",
+          "kind": "value",
+          "expression": "becquerel",
+          "description": "becquerel",
+          "importStatement": "from octopy.dimensions import becquerel"
+        },
+        {
           "name": "candela",
           "kind": "value",
           "expression": "candela",
@@ -2650,6 +3224,13 @@
           "expression": "coulomb",
           "description": "coulomb",
           "importStatement": "from octopy.dimensions import coulomb"
+        },
+        {
+          "name": "degree",
+          "kind": "value",
+          "expression": "degree",
+          "description": "degree",
+          "importStatement": "from octopy.dimensions import degree"
         },
         {
           "name": "dimensionless",
@@ -2666,11 +3247,46 @@
           "importStatement": "from octopy.dimensions import farad"
         },
         {
+          "name": "gram",
+          "kind": "value",
+          "expression": "gram",
+          "description": "gram",
+          "importStatement": "from octopy.dimensions import gram"
+        },
+        {
+          "name": "gray",
+          "kind": "value",
+          "expression": "gray",
+          "description": "gray",
+          "importStatement": "from octopy.dimensions import gray"
+        },
+        {
+          "name": "henry",
+          "kind": "value",
+          "expression": "henry",
+          "description": "henry",
+          "importStatement": "from octopy.dimensions import henry"
+        },
+        {
+          "name": "hertz",
+          "kind": "value",
+          "expression": "hertz",
+          "description": "hertz",
+          "importStatement": "from octopy.dimensions import hertz"
+        },
+        {
           "name": "joule",
           "kind": "value",
           "expression": "joule",
           "description": "joule",
           "importStatement": "from octopy.dimensions import joule"
+        },
+        {
+          "name": "katal",
+          "kind": "value",
+          "expression": "katal",
+          "description": "katal",
+          "importStatement": "from octopy.dimensions import katal"
         },
         {
           "name": "kelvin",
@@ -2685,6 +3301,20 @@
           "expression": "kilogram",
           "description": "kilogram",
           "importStatement": "from octopy.dimensions import kilogram"
+        },
+        {
+          "name": "lumen",
+          "kind": "value",
+          "expression": "lumen",
+          "description": "lumen",
+          "importStatement": "from octopy.dimensions import lumen"
+        },
+        {
+          "name": "lux",
+          "kind": "value",
+          "expression": "lux",
+          "description": "lux",
+          "importStatement": "from octopy.dimensions import lux"
         },
         {
           "name": "meter",
@@ -2715,11 +3345,25 @@
           "importStatement": "from octopy.dimensions import newton"
         },
         {
+          "name": "ohm",
+          "kind": "value",
+          "expression": "ohm",
+          "description": "ohm",
+          "importStatement": "from octopy.dimensions import ohm"
+        },
+        {
           "name": "pascal",
           "kind": "value",
           "expression": "pascal",
           "description": "pascal",
           "importStatement": "from octopy.dimensions import pascal"
+        },
+        {
+          "name": "radian",
+          "kind": "value",
+          "expression": "radian",
+          "description": "radian",
+          "importStatement": "from octopy.dimensions import radian"
         },
         {
           "name": "second",
@@ -2729,6 +3373,20 @@
           "importStatement": "from octopy.dimensions import second"
         },
         {
+          "name": "siemens",
+          "kind": "value",
+          "expression": "siemens",
+          "description": "siemens",
+          "importStatement": "from octopy.dimensions import siemens"
+        },
+        {
+          "name": "sievert",
+          "kind": "value",
+          "expression": "sievert",
+          "description": "sievert",
+          "importStatement": "from octopy.dimensions import sievert"
+        },
+        {
           "name": "tesla",
           "kind": "value",
           "expression": "tesla",
@@ -2736,11 +3394,25 @@
           "importStatement": "from octopy.dimensions import tesla"
         },
         {
+          "name": "volt",
+          "kind": "value",
+          "expression": "volt",
+          "description": "volt",
+          "importStatement": "from octopy.dimensions import volt"
+        },
+        {
           "name": "watt",
           "kind": "value",
           "expression": "watt",
           "description": "watt",
           "importStatement": "from octopy.dimensions import watt"
+        },
+        {
+          "name": "weber",
+          "kind": "value",
+          "expression": "weber",
+          "description": "weber",
+          "importStatement": "from octopy.dimensions import weber"
         }
       ]
     },

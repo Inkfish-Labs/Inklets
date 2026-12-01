@@ -3,7 +3,7 @@
   "displayName": "Inklets",
   "icon": "media/inkfish-labs-logo-clear-alt.png",
   "description": "A plotting-first catalogue for browsing and inserting the OctoPy API.",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "publisher": "inkfish-labs",
   "license": "MIT LICENSE",
   "repository": {

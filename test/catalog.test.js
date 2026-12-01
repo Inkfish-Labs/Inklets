@@ -47,8 +47,8 @@ test("function snippets include selected optional arguments as keywords", () => 
 });
 
 test("bundled catalog matches the pinned OctoPy release and includes API categories", () => {
-    assert.equal(catalog.version, "0.16.0");
-    assert.equal(catalog.sourceCommit, "2ba1cdbfb4d37f6107db122e274fb97d5c5a7940");
+    assert.equal(catalog.version, "0.18.0");
+    assert.equal(catalog.sourceCommit, "b993997c85093142412d7c8a5714a9b400c75b51");
     assert.equal(catalog.symbols.length, 167);
     assert.deepEqual(catalog.categories.map((category) => category.id), [
         "plotting", "fitting", "measurement", "electronics", "dimensions",
@@ -95,6 +95,16 @@ test("bundled catalog matches the pinned OctoPy release and includes API categor
     assert.equal(entry("measurement", "Measurement").kind, "callable");
     assert.equal(entry("units", "metre").expression, "metre");
     assert.equal(entry("constants", "c").expression, "consts.c");
+    for (const name of ["contour_plot", "heatmap_plot", "histogram_plot", "polar_plot"]) {
+        assert.equal(entry("plotting", name).kind, "callable");
+    }
+    for (const name of ["sin", "cos", "tan", "arcsin", "arccos", "arctan"]) {
+        assert.equal(entry("measurement", name).kind, "callable");
+    }
+    assert.equal(entry("fitting", "PolynomialFit").kind, "callable");
+    assert.equal(entry("styling", "quick_style").kind, "callable");
+    assert.equal(entry("units", "degree").expression, "degree");
+    assert.equal(entry("units", "radian").expression, "radian");
     for (const category of catalog.categories) {
         for (const item of category.entries) {
             assert.equal(typeof item.name, "string");

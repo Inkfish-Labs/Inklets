@@ -7,6 +7,66 @@ const apiCategory = document.getElementById("api-category");
 const addImport = document.getElementById("add-import");
 const apiItems = document.getElementById("api-items");
 const refresh = document.getElementById("refresh");
+const unitSymbols = {
+    ampere: "A",
+    becquerel: "Bq",
+    candela: "cd",
+    coulomb: "C",
+    degree: "°",
+    dimensionless: "1",
+    farad: "F",
+    gram: "g",
+    gray: "Gy",
+    henry: "H",
+    hertz: "Hz",
+    joule: "J",
+    katal: "kat",
+    kelvin: "K",
+    kilogram: "kg",
+    lumen: "lm",
+    lux: "lx",
+    meter: "m",
+    metre: "m",
+    mole: "mol",
+    newton: "N",
+    ohm: "Ω",
+    pascal: "Pa",
+    radian: "rad",
+    second: "s",
+    siemens: "S",
+    sievert: "Sv",
+    tesla: "T",
+    volt: "V",
+    watt: "W",
+    weber: "Wb"
+};
+const constantSymbols = {
+    alpha: "α",
+    amu: "mᵤ",
+    atm: "atm",
+    bohr_radius: "a₀",
+    c: "c",
+    e: "e",
+    eps0: "ε₀",
+    ev: "eV",
+    F: "F",
+    g: "g",
+    G: "G",
+    h: "h",
+    hbar: "ℏ",
+    kb: "kB",
+    me: "mₑ",
+    mn: "mₙ",
+    mp: "mₚ",
+    mu0: "μ₀",
+    muB: "μB",
+    Na: "Nₐ",
+    pi: "π",
+    R: "R",
+    rydberg: "R∞",
+    sigma: "σ",
+    zero_celsius: "0°C"
+};
 let catalog;
 
 function renderApi() {
@@ -16,6 +76,19 @@ function renderApi() {
         !apiCategory.value || category.id === apiCategory.value
     );
     let count = 0;
+    const showSymbols = !apiCategory.value || apiCategory.value === "symbols";
+    const symbols = showSymbols ? (catalog.symbols || []).filter((entry) =>
+        [entry.name, entry.value].filter(Boolean).join(" ").toLowerCase().includes(needle)
+    ) : [];
+    if (!apiCategory.value && symbols.length) {
+        const heading = document.createElement("h2");
+        heading.textContent = "Symbols";
+        apiItems.appendChild(heading);
+    }
+    for (const symbol of symbols) {
+        apiItems.appendChild(createSymbolItem(symbol));
+        count += 1;
+    }
     for (const category of categories) {
         const entries = category.entries.filter((entry) => {
             const parameters = [...(entry.required || []), ...(entry.optional || [])]
@@ -39,9 +112,69 @@ function renderApi() {
     if (!count) {
         const empty = document.createElement("p");
         empty.className = "empty";
-        empty.textContent = "No catalogue functions match.";
+        empty.textContent = "No catalogue items match.";
         apiItems.appendChild(empty);
     }
+}
+
+function createSymbolItem(symbol) {
+    const card = document.createElement("article");
+    card.className = "api-item symbol-item";
+
+    const preview = document.createElement("div");
+    preview.className = "symbol-preview";
+    preview.textContent = symbol.value;
+    card.appendChild(preview);
+
+    const body = document.createElement("div");
+    body.className = "api-body";
+    const insert = document.createElement("button");
+    insert.type = "button";
+    insert.className = "insert-button";
+    insert.title = `Insert ${symbol.name} at the cursor`;
+    const name = document.createElement("strong");
+    name.textContent = symbol.name;
+    insert.appendChild(name);
+
+    const format = document.createElement("select");
+    format.className = "symbol-format";
+    format.setAttribute("aria-label", `Insertion format for ${symbol.name}`);
+    for (const [value, label] of [
+        ["fstring", "F-string"],
+        ["expression", "Expression"],
+        ["literal", "Literal"]
+    ]) {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = label;
+        format.appendChild(option);
+    }
+    format.value = "fstring";
+    insert.addEventListener("click", () => vscode.postMessage({
+        type: "insert",
+        kind: "symbol",
+        name: symbol.name,
+        format: format.value,
+        includeImport: addImport.checked
+    }));
+    body.appendChild(insert);
+    body.appendChild(format);
+
+    if (symbol.importStatement) {
+        const copy = document.createElement("button");
+        copy.type = "button";
+        copy.className = "copy-import";
+        copy.textContent = "Copy import";
+        copy.title = symbol.importStatement;
+        copy.addEventListener("click", () => vscode.postMessage({
+            type: "copy-import",
+            kind: "symbol",
+            name: symbol.name
+        }));
+        body.appendChild(copy);
+    }
+    card.appendChild(body);
+    return card;
 }
 
 function createApiItem(category, entry) {
@@ -134,6 +267,20 @@ function createPreview(entry, categoryId) {
     svg.setAttribute("aria-label", `${entry.name} example`);
     svg.setAttribute("role", "img");
     svg.classList.add("plot-preview");
+    const symbol = categoryId === "units"
+        ? unitSymbols[entry.name]
+        : categoryId === "constants"
+            ? constantSymbols[entry.name]
+            : undefined;
+    if (symbol) {
+        addSvg(svg, "text", {
+            x: "32",
+            y: "25",
+            "text-anchor": "middle",
+            class: "preview-symbol"
+        }).textContent = symbol;
+        return svg;
+    }
     addSvg(svg, "path", { d: "M7 34H58M7 34V6", class: "axis" });
 
     const name = entry.name.toLowerCase();
@@ -172,6 +319,7 @@ function addSvg(svg, tag, attributes) {
         element.setAttribute(name, value);
     }
     svg.appendChild(element);
+    return element;
 }
 
 function receiveCatalog(message) {
@@ -182,6 +330,12 @@ function receiveCatalog(message) {
         option.value = category.id;
         option.textContent = category.label;
         apiCategory.appendChild(option);
+    }
+    if ((catalog.symbols || []).length) {
+        const symbols = document.createElement("option");
+        symbols.value = "symbols";
+        symbols.textContent = "Symbols";
+        apiCategory.appendChild(symbols);
     }
     const all = document.createElement("option");
     all.value = "";

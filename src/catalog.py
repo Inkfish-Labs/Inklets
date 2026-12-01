@@ -6,8 +6,8 @@ import inspect
 import json
 from pathlib import Path
 
-PINNED_VERSION = "0.16.0"
-SOURCE_COMMIT = "754c70fa9ade09ef0e2fdc51bcece7bbf69758b6"
+PINNED_VERSION = "0.18.0"
+SOURCE_COMMIT = "b993997c85093142412d7c8a5714a9b400c75b51"
 CATALOG_PATH = Path(__file__).with_name("default-catalog.json")
 API_MODULES = (
     ("plotting", "Plotting"),

@@ -51,7 +51,7 @@ class CatalogProvider {
             } else if (message.type === "refresh") {
                 void this.refresh();
             } else if (message.type === "copy-import") {
-                void this.copyImport(message.category, message.name);
+                void this.copyImport(message.category, message.name, message.kind);
             }
         }));
     }
@@ -196,9 +196,14 @@ class CatalogProvider {
         return [process.platform === "win32" ? "python" : "python3"];
     }
 
-    async copyImport(categoryId, name) {
-        const category = this.catalog.categories.find((entry) => entry.id === categoryId);
-        const item = category && category.entries.find((entry) => entry.name === name);
+    async copyImport(categoryId, name, kind) {
+        let item;
+        if (kind === "symbol") {
+            item = (this.catalog.symbols || []).find((entry) => entry.name === name);
+        } else {
+            const category = this.catalog.categories.find((entry) => entry.id === categoryId);
+            item = category && category.entries.find((entry) => entry.name === name);
+        }
         if (!item || !item.importStatement) {
             void vscode.window.showErrorMessage("This item does not provide an import statement.");
             return;

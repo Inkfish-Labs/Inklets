@@ -18,8 +18,8 @@ inspect the API currently installed in the selected Python environment, run
 Command Palette (`Ctrl+Shift+P`) or select the refresh button. The extension
 does not probe Python automatically.
 
-The bundled catalog is generated from OctoPy 0.16.0 at commit
-`2ba1cdbfb4d37f6107db122e274fb97d5c5a7940`. Run
+The bundled catalog is generated from OctoPy 0.18.0 at commit
+`b993997c85093142412d7c8a5714a9b400c75b51`. Run
 **OctoPy: Use Packaged Catalogue** to discard an installed-environment
 refresh for the current extension session.
 
