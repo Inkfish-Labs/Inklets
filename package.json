@@ -4,7 +4,7 @@
   "icon": "media/inkfish-labs-logo-clear-alt.png",
   "description": "A plotting-first catalogue for browsing and inserting the OctoPy API.",
   "version": "0.3.1",
-  "publisher": "inkfish-labs",
+  "publisher": "InkfishLabs",
   "license": "MIT LICENSE",
   "repository": {
     "type": "git",

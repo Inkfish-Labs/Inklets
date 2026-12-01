@@ -1,4 +1,6 @@
 test/**
 .vscode/**
+.github/**
+octopy-source/**
 .gitignore
 **/__pycache__/**
