@@ -48,8 +48,9 @@ installation, use `npx @vscode/vsce package` and install the resulting VSIX via
 VS Code's **Extensions: Install from VSIX** command.
 
 The catalog is pinned to the OctoPy version and source commit shown above.
-With that OctoPy version installed in the selected Python environment,
-regenerate and verify it with:
+Use Python 3.12, as in the publishing workflow, with that OctoPy version
+installed to regenerate and verify it. Python versions can format signatures
+differently:
 
 ```powershell
 python src/catalog.py --output src/default-catalog.json

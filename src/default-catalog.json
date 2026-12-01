@@ -846,7 +846,7 @@
         {
           "name": "annotate_fit",
           "kind": "callable",
-          "signature": "(ax: matplotlib.axes._axes.Axes, fit: Any, color: str | None = None) -> None",
+          "signature": "(ax: matplotlib.axes._axes.Axes, fit: Any, color: Optional[str] = None) -> None",
           "description": "Add a text box with the fit parameters (model fits) and \u03c7\u00b2, reduced \u03c7\u00b2, p and R\u00b2.",
           "required": [
             {
@@ -869,7 +869,7 @@
         {
           "name": "bode_plot",
           "kind": "callable",
-          "signature": "(frequency: Sequence[float], gain: Sequence[float] | None = None, phase: Sequence[float] | None = None, title: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, gain_db: Sequence[float] | None = None, ax: matplotlib.axes._axes.Axes | None = None, xlabel: str = 'Frequency (Hz)', gain_label: str = 'Gain (dB)', phase_label: str = 'Phase (\u00b0)', label: str | None = None, color: str | None = None, phase_color: str | None = None, marker: str = 'o', linestyle: str = '-', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = 'log') -> matplotlib.figure.Figure",
+          "signature": "(frequency: Sequence[float], gain: Optional[Sequence[float]] = None, phase: Optional[Sequence[float]] = None, title: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, gain_db: Optional[Sequence[float]] = None, ax: Optional[matplotlib.axes._axes.Axes] = None, xlabel: str = 'Frequency (Hz)', gain_label: str = 'Gain (dB)', phase_label: str = 'Phase (\u00b0)', label: Optional[str] = None, color: Optional[str] = None, phase_color: Optional[str] = None, marker: str = 'o', linestyle: str = '-', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = 'log') -> matplotlib.figure.Figure",
           "description": "Bode plot: gain in dB against frequency, with phase in degrees on a twin axis.",
           "required": [
             {
@@ -956,7 +956,7 @@
         {
           "name": "contour_plot",
           "kind": "callable",
-          "signature": "(z: Sequence[Sequence[float]], x: Sequence[float] | None = None, y: Sequence[float] | None = None, levels: int | Sequence[float] = 10, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, filled: bool = True, labels: bool = False, cmap: str | matplotlib.colors.Colormap | None = None, colorbar: bool = True, colorbar_label: str | None = None, vmin: float | None = None, vmax: float | None = None) -> matplotlib.figure.Figure",
+          "signature": "(z: Sequence[Sequence[float]], x: Optional[Sequence[float]] = None, y: Optional[Sequence[float]] = None, levels: Union[int, Sequence[float]] = 10, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, filled: bool = True, labels: bool = False, cmap: Union[str, matplotlib.colors.Colormap, NoneType] = None, colorbar: bool = True, colorbar_label: Optional[str] = None, vmin: Optional[float] = None, vmax: Optional[float] = None) -> matplotlib.figure.Figure",
           "description": "Plot contours of a scalar field measured on a rectangular grid.",
           "required": [
             {
@@ -1043,7 +1043,7 @@
         {
           "name": "errorbar_plot",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str = 'o', capsize: float = 3, xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], yerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, marker: str = 'o', capsize: float = 3, xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
           "description": "Plot measurements with optional symmetric or asymmetric uncertainties.",
           "required": [
             {
@@ -1126,7 +1126,7 @@
         {
           "name": "heatmap_plot",
           "kind": "callable",
-          "signature": "(z: Sequence[Sequence[float]], x: Sequence[float] | None = None, y: Sequence[float] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, cmap: str | matplotlib.colors.Colormap | None = None, colorbar: bool = True, colorbar_label: str | None = None, vmin: float | None = None, vmax: float | None = None, origin: Literal['upper', 'lower'] = 'lower') -> matplotlib.figure.Figure",
+          "signature": "(z: Sequence[Sequence[float]], x: Optional[Sequence[float]] = None, y: Optional[Sequence[float]] = None, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, cmap: Union[str, matplotlib.colors.Colormap, NoneType] = None, colorbar: bool = True, colorbar_label: Optional[str] = None, vmin: Optional[float] = None, vmax: Optional[float] = None, origin: Literal['upper', 'lower'] = 'lower') -> matplotlib.figure.Figure",
           "description": "Plot regularly sampled two-dimensional detector or field data.",
           "required": [
             {
@@ -1205,7 +1205,7 @@
         {
           "name": "histogram_plot",
           "kind": "callable",
-          "signature": "(values: Sequence[float], bins: int | str | Sequence[float] = 'auto', title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, density: bool = False, cumulative: bool = False, alpha: float = 0.8) -> matplotlib.figure.Figure",
+          "signature": "(values: Sequence[float], bins: Union[int, str, Sequence[float]] = 'auto', title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, density: bool = False, cumulative: bool = False, alpha: float = 0.8) -> matplotlib.figure.Figure",
           "description": "Plot a count or probability-density histogram of repeated measurements.",
           "required": [
             {
@@ -1276,7 +1276,7 @@
         {
           "name": "line_plot",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str | None = None, linestyle: str = '-', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, marker: Optional[str] = None, linestyle: str = '-', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
           "description": "Draw a line on ax (or a new figure), and return the figure.",
           "required": [
             {
@@ -1351,7 +1351,7 @@
         {
           "name": "polar_plot",
           "kind": "callable",
-          "signature": "(angle: Sequence[float], radius: Sequence[float], title: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, degrees: bool = True, label: str | None = None, color: str | None = None, marker: str | None = None, linestyle: str = '-', radial_label: str | None = None) -> matplotlib.figure.Figure",
+          "signature": "(angle: Sequence[float], radius: Sequence[float], title: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, degrees: bool = True, label: Optional[str] = None, color: Optional[str] = None, marker: Optional[str] = None, linestyle: str = '-', radial_label: Optional[str] = None) -> matplotlib.figure.Figure",
           "description": "Plot an angular response or polar radiation pattern.",
           "required": [
             {
@@ -1418,7 +1418,7 @@
         {
           "name": "scatter_plot",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], c: Sequence[float] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, label: str | None = None, color: str | None = None, marker: str = 'o', cmap: str | matplotlib.colors.Colormap | None = None, colorbar: bool = False, colorbar_label: str | None = None, vmin: float | None = None, vmax: float | None = None, xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], c: Optional[Sequence[float]] = None, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, label: Optional[str] = None, color: Optional[str] = None, marker: str = 'o', cmap: Union[str, matplotlib.colors.Colormap, NoneType] = None, colorbar: bool = False, colorbar_label: Optional[str] = None, vmin: Optional[float] = None, vmax: Optional[float] = None, xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
           "description": "Scatter points, optionally coloured by ``c`` with a colormap and colourbar.",
           "required": [
             {
@@ -1513,7 +1513,7 @@
         {
           "name": "scatter_with_bands",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, confidence_band: bool = True, prediction_band: bool = True, confidence_level: float = 0.95, confidence_uncertainty: float | Sequence[float] | None = None, prediction_uncertainty: float | Sequence[float] | None = None, fit_range: Tuple[float, float] | None = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, yerr: Union[float, Sequence[float], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, use_errors: bool = True, confidence_band: bool = True, prediction_band: bool = True, confidence_level: float = 0.95, confidence_uncertainty: Union[float, Sequence[float], NoneType] = None, prediction_uncertainty: Union[float, Sequence[float], NoneType] = None, fit_range: Optional[Tuple[float, float]] = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: Optional[str] = None, fit_color: Optional[str] = None, marker: str = 'o', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
           "description": "Plot a linear fit with pointwise confidence and prediction bands.",
           "required": [
             {
@@ -1632,7 +1632,7 @@
         {
           "name": "scatter_with_fit",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, label_intercept: bool = True, figsize: Tuple[float, float] = (8, 5), *, ax: matplotlib.axes._axes.Axes | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: str | Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, label_slope: bool = True, label_intercept: bool = True, figsize: Tuple[float, float] = (8, 5), *, ax: Optional[matplotlib.axes._axes.Axes] = None, yerr: Union[float, Sequence[float], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, use_errors: bool = True, model: Union[str, Callable[..., Any], NoneType] = None, p0: Optional[Sequence[float]] = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: Optional[str] = None, fit_color: Optional[str] = None, marker: str = 'o', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
           "description": "Plot measurements and a fit (polynomial, or ``model`` when given).",
           "required": [
             {
@@ -1747,7 +1747,7 @@
         {
           "name": "scatter_with_residuals",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, label_slope: bool = True, figsize: Tuple[float, float] = (8, 7), *, axes: Tuple[matplotlib.axes._axes.Axes, matplotlib.axes._axes.Axes] | None = None, yerr: float | Sequence[float] | None = None, xerr: float | Sequence[float] | Sequence[Sequence[float]] | None = None, use_errors: bool = True, model: str | Callable[..., Any] | None = None, p0: Sequence[float] | None = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: str | None = None, fit_color: str | None = None, marker: str = 'o', xscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None, yscale: Literal['linear', 'log', 'symlog', 'logit'] | None = None) -> matplotlib.figure.Figure",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, label_slope: bool = True, figsize: Tuple[float, float] = (8, 7), *, axes: Optional[Tuple[matplotlib.axes._axes.Axes, matplotlib.axes._axes.Axes]] = None, yerr: Union[float, Sequence[float], NoneType] = None, xerr: Union[float, Sequence[float], Sequence[Sequence[float]], NoneType] = None, use_errors: bool = True, model: Union[str, Callable[..., Any], NoneType] = None, p0: Optional[Sequence[float]] = None, show_stats: bool = False, print_summary: bool = False, label: str = 'data', color: Optional[str] = None, fit_color: Optional[str] = None, marker: str = 'o', xscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None, yscale: Optional[Literal['linear', 'log', 'symlog', 'logit']] = None) -> matplotlib.figure.Figure",
           "description": "Plot a fit (polynomial, or ``model``) and its residuals (observed minus predicted).",
           "required": [
             {
@@ -1864,7 +1864,7 @@
         {
           "name": "ModelFit",
           "kind": "callable",
-          "signature": "(model: Callable[..., Any], names: Tuple[str, ...], values: numpy.ndarray, uncertainties: numpy.ndarray, covariance: numpy.ndarray, residuals: numpy.ndarray, dof: int, r_squared: float | None, chi_squared: float | None = None, reduced_chi_squared: float | None = None, p_value: float | None = None) -> None",
+          "signature": "(model: Callable[..., Any], names: Tuple[str, ...], values: numpy.ndarray, uncertainties: numpy.ndarray, covariance: numpy.ndarray, residuals: numpy.ndarray, dof: int, r_squared: Optional[float], chi_squared: Optional[float] = None, reduced_chi_squared: Optional[float] = None, p_value: Optional[float] = None) -> None",
           "description": "Result of :func:`fit_model`.",
           "required": [
             {
@@ -1919,7 +1919,7 @@
         {
           "name": "PolynomialFit",
           "kind": "callable",
-          "signature": "(coefficients: numpy.ndarray, residuals: numpy.ndarray, r_squared: float | None, chi_squared: float | None, reduced_chi_squared: float | None, p_value: float | None = None, dof: int | None = None) -> None",
+          "signature": "(coefficients: numpy.ndarray, residuals: numpy.ndarray, r_squared: Optional[float], chi_squared: Optional[float], reduced_chi_squared: Optional[float], p_value: Optional[float] = None, dof: Optional[int] = None) -> None",
           "description": "Fit results; coefficients are ordered from highest power to constant.",
           "required": [
             {
@@ -2032,7 +2032,7 @@
         {
           "name": "fit_data",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], model: str | Callable[..., Any] | None = None, degree: int = 1, yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000, print_summary: bool = False) -> octopy.fitting.PolynomialFit | octopy.fitting.ModelFit",
+          "signature": "(x: Sequence[float], y: Sequence[float], model: Union[str, Callable[..., Any], NoneType] = None, degree: int = 1, yerr: Union[float, Sequence[float], NoneType] = None, p0: Optional[Sequence[float]] = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000, print_summary: bool = False) -> Union[octopy.fitting.PolynomialFit, octopy.fitting.ModelFit]",
           "description": "Fit data with a polynomial or a callable/built-in named model.",
           "required": [
             {
@@ -2079,7 +2079,7 @@
         {
           "name": "fit_model",
           "kind": "callable",
-          "signature": "(model: Callable[..., Any], x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000, print_summary: bool = False) -> octopy.fitting.ModelFit",
+          "signature": "(model: Callable[..., Any], x: Sequence[float], y: Sequence[float], yerr: Union[float, Sequence[float], NoneType] = None, p0: Optional[Sequence[float]] = None, *, bounds: Tuple[Any, Any] = (-inf, inf), maxfev: int = 20000, print_summary: bool = False) -> octopy.fitting.ModelFit",
           "description": "Fit ``model(x, *parameters)`` to y by (weighted) least squares.",
           "required": [
             {
@@ -2166,7 +2166,7 @@
         {
           "name": "linear_fit",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], yerr: float | Sequence[float] | None = None, *, print_summary: bool = False) -> octopy.fitting.PolynomialFit",
+          "signature": "(x: Sequence[float], y: Sequence[float], yerr: Union[float, Sequence[float], NoneType] = None, *, print_summary: bool = False) -> octopy.fitting.PolynomialFit",
           "description": "Fit ``y = gradient * x + intercept``.",
           "required": [
             {
@@ -2223,7 +2223,7 @@
         {
           "name": "polynomial_fit",
           "kind": "callable",
-          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, yerr: float | Sequence[float] | None = None, *, print_summary: bool = False) -> octopy.fitting.PolynomialFit",
+          "signature": "(x: Sequence[float], y: Sequence[float], degree: int = 1, yerr: Union[float, Sequence[float], NoneType] = None, *, print_summary: bool = False) -> octopy.fitting.PolynomialFit",
           "description": "Fit a polynomial, optionally weighting by independent y uncertainties.",
           "required": [
             {
@@ -2282,7 +2282,7 @@
         {
           "name": "Measurement",
           "kind": "callable",
-          "signature": "(value: Any, uncertainty: Any | None = None, unit: str | octopy.dimensions.Unit | None = None, prefix: str | None = None) -> None",
+          "signature": "(value: Any, uncertainty: Optional[Any] = None, unit: Union[str, octopy.dimensions.Unit, NoneType] = None, prefix: Optional[str] = None) -> None",
           "description": "Scalar or array of values and their absolute standard uncertainties.",
           "required": [
             {
@@ -2556,7 +2556,7 @@
         {
           "name": "Resonance",
           "kind": "callable",
-          "signature": "(frequency: float, peak: float, bandwidth: float | None, q_factor: float | None, lower: float | None, upper: float | None) -> None",
+          "signature": "(frequency: float, peak: float, bandwidth: Optional[float], q_factor: Optional[float], lower: Optional[float], upper: Optional[float]) -> None",
           "description": "Peak location and half-power bandwidth; bandwidth and Q are None if not bracketed.",
           "required": [
             {
@@ -2590,7 +2590,7 @@
         {
           "name": "cutoff_frequencies",
           "kind": "callable",
-          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], *, reference_db: float | None = None, drop_db: float = np.float64(3.010299956639812)) -> numpy.ndarray",
+          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], *, reference_db: Optional[float] = None, drop_db: float = np.float64(3.010299956639812)) -> numpy.ndarray",
           "description": "Every frequency where the gain crosses ``reference_db - drop_db`` (the -3 dB points).",
           "required": [
             {
@@ -2617,7 +2617,7 @@
         {
           "name": "cutoff_frequency",
           "kind": "callable",
-          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], *, reference_db: float | None = None, drop_db: float = np.float64(3.010299956639812), which: Literal['first', 'last'] = 'first') -> float",
+          "signature": "(frequency: Sequence[float], gain_db: Sequence[float], *, reference_db: Optional[float] = None, drop_db: float = np.float64(3.010299956639812), which: Literal['first', 'last'] = 'first') -> float",
           "description": "The -3 dB frequency; ``which`` picks the first or last crossing when there are several.",
           "required": [
             {
@@ -2747,7 +2747,7 @@
         {
           "name": "rise_time",
           "kind": "callable",
-          "signature": "(t: Sequence[float], y: Sequence[float], low: float = 0.1, high: float = 0.9, *, initial: float | None = None, final: float | None = None) -> float",
+          "signature": "(t: Sequence[float], y: Sequence[float], low: float = 0.1, high: float = 0.9, *, initial: Optional[float] = None, final: Optional[float] = None) -> float",
           "description": "Time for a step to go from ``low`` to ``high`` of its swing (10\u201390% by default).",
           "required": [
             {
@@ -2808,7 +2808,7 @@
         {
           "name": "time_constant",
           "kind": "callable",
-          "signature": "(t: Sequence[float], y: Sequence[float], *, kind: Literal['decay', 'rise'] = 'decay', yerr: float | Sequence[float] | None = None, p0: Sequence[float] | None = None) -> octopy.fitting.ModelFit",
+          "signature": "(t: Sequence[float], y: Sequence[float], *, kind: Literal['decay', 'rise'] = 'decay', yerr: Union[float, Sequence[float], NoneType] = None, p0: Optional[Sequence[float]] = None) -> octopy.fitting.ModelFit",
           "description": "Fit an RC exponential and return the :class:`ModelFit`; read ``fit.parameter(\"tau\")``.",
           "required": [
             {
@@ -3004,7 +3004,7 @@
         {
           "name": "add_colorbar",
           "kind": "callable",
-          "signature": "(fig: matplotlib.figure.Figure, ax: matplotlib.axes._axes.Axes, mappable: matplotlib.colorizer._ScalarMappable, label: str | None = None) -> matplotlib.colorbar.Colorbar",
+          "signature": "(fig: matplotlib.figure.Figure, ax: matplotlib.axes._axes.Axes, mappable: matplotlib.colorizer._ScalarMappable, label: Optional[str] = None) -> matplotlib.colorbar.Colorbar",
           "description": "Attach a colourbar for ``mappable`` to ``ax``, optionally labelled.",
           "required": [
             {
@@ -3031,7 +3031,7 @@
         {
           "name": "apply_theme",
           "kind": "callable",
-          "signature": "(font_family: str = 'Noto Sans', *, preset: str = 'notebook', cmap: str | matplotlib.colors.Colormap | None = 'crest', palette: str | Sequence[Any] | None = None, rc: Mapping[str, Any] | None = None) -> None",
+          "signature": "(font_family: str = 'Noto Sans', *, preset: str = 'notebook', cmap: Union[str, matplotlib.colors.Colormap, NoneType] = 'crest', palette: Union[str, Sequence[Any], NoneType] = None, rc: Optional[Mapping[str, Any]] = None) -> None",
           "description": "Apply a global Seaborn/Matplotlib theme.",
           "required": [],
           "optional": [
@@ -3061,7 +3061,7 @@
         {
           "name": "finish_plot",
           "kind": "callable",
-          "signature": "(fig: matplotlib.figure.Figure, filename: str | pathlib.Path | None = None, save_directory: str | pathlib.Path | None = None, show: bool = False, *, dpi: float | None = None) -> matplotlib.figure.Figure",
+          "signature": "(fig: matplotlib.figure.Figure, filename: Union[str, pathlib.Path, NoneType] = None, save_directory: Union[str, pathlib.Path, NoneType] = None, show: bool = False, *, dpi: Optional[float] = None) -> matplotlib.figure.Figure",
           "description": "Tidy the layout, optionally save the figure, optionally show it,",
           "required": [
             {
@@ -3092,7 +3092,7 @@
         {
           "name": "get_cmap",
           "kind": "callable",
-          "signature": "(cmap: str | matplotlib.colors.Colormap | None = None) -> matplotlib.colors.Colormap",
+          "signature": "(cmap: Union[str, matplotlib.colors.Colormap, NoneType] = None) -> matplotlib.colors.Colormap",
           "description": "Resolve a colormap, using Matplotlib's current global colormap by default.",
           "required": [],
           "optional": [
@@ -3106,7 +3106,7 @@
         {
           "name": "quick_style",
           "kind": "callable",
-          "signature": "(ax: matplotlib.axes._axes.Axes, *, preset: str = 'paper', cmap: str | matplotlib.colors.Colormap | None = 'crest', palette: str | Sequence[Any] | None = None, rc: Mapping[str, Any] | None = None, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None, legend: bool = True) -> matplotlib.axes._axes.Axes",
+          "signature": "(ax: matplotlib.axes._axes.Axes, *, preset: str = 'paper', cmap: Union[str, matplotlib.colors.Colormap, NoneType] = 'crest', palette: Union[str, Sequence[Any], NoneType] = None, rc: Optional[Mapping[str, Any]] = None, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None, legend: bool = True) -> matplotlib.axes._axes.Axes",
           "description": "Apply a common theme and axis styling in one call.",
           "required": [
             {
@@ -3153,7 +3153,7 @@
         {
           "name": "show_plot",
           "kind": "callable",
-          "signature": "(fig: matplotlib.figure.Figure | None = None) -> matplotlib.figure.Figure",
+          "signature": "(fig: Optional[matplotlib.figure.Figure] = None) -> matplotlib.figure.Figure",
           "description": "Display a figure, or the current figure when none is supplied.",
           "required": [],
           "optional": [
@@ -3167,7 +3167,7 @@
         {
           "name": "style_axis",
           "kind": "callable",
-          "signature": "(ax: matplotlib.axes._axes.Axes, title: str | None = None, xlabel: str | None = None, ylabel: str | None = None) -> None",
+          "signature": "(ax: matplotlib.axes._axes.Axes, title: Optional[str] = None, xlabel: Optional[str] = None, ylabel: Optional[str] = None) -> None",
           "description": "Set a bold title and axis labels on ``ax``.",
           "required": [
             {
